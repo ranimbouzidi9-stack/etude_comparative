@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "canonical_attribute_id": 1,
+    "alias_key": "saveur",
+    "scope_category_code": "*",
+    "priority": 100
+  },
+  {
+    "id": 2,
+    "canonical_attribute_id": 1,
+    "alias_key": "gout",
+    "scope_category_code": "*",
+    "priority": 100
+  },
+  {
+    "id": 3,
+    "canonical_attribute_id": 1,
+    "alias_key": "arome",
+    "scope_category_code": "*",
+    "priority": 100
+  },
+  {
+    "id": 4,
+    "canonical_attribute_id": 2,
+    "alias_key": "enrichi",
+    "scope_category_code": "alimentaire.cremerie.beurre",
+    "priority": 100
+  }
+]

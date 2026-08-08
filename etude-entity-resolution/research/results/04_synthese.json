@@ -1,0 +1,489 @@
+{
+  "dataset": "v1",
+  "pipelines": {
+    "01_connaissance_metier": {
+      "famille": "règles + graphe de connaissance",
+      "blocking": {
+        "scope": "TOUS",
+        "paires_possibles": 1281408,
+        "paires_candidates": 772,
+        "reduction_ratio": 0.999398,
+        "vrais_matchs_connus": 179,
+        "vrais_matchs_retenus": 178,
+        "pairs_completeness": 0.9944,
+        "paires_annotees_retenues": 655,
+        "paires_annotees_total": 697,
+        "pairs_quality_sur_annotees": 0.2718,
+        "candidates_non_annotees": 117
+      },
+      "froid": {
+        "scope": "TOUS",
+        "paires_annotees_evaluees": 697,
+        "automatique": {
+          "precision": 0.9185,
+          "rappel": 0.6927,
+          "f1": 0.7898,
+          "tp": 124,
+          "fp": 11,
+          "fn": 55,
+          "tn": 507
+        },
+        "decisif": {
+          "precision": 0.9185,
+          "rappel": 0.9466,
+          "f1": 0.9323,
+          "tp": 124,
+          "fp": 11,
+          "fn": 7,
+          "tn": 174
+        },
+        "abstentions_sur_annotees": 381,
+        "taux_abstention": 0.5466,
+        "abstentions_totales": 487,
+        "matchs_proposes_total": 144,
+        "confusion": {
+          "NOT_SAME_PRODUCT→ABSTAIN": 158,
+          "NOT_SAME_PRODUCT→MATCH": 4,
+          "NOT_SAME_PRODUCT→NON_MATCH": 55,
+          "PRICE_COMPARABLE_GROUP→ABSTAIN": 175,
+          "PRICE_COMPARABLE_GROUP→MATCH": 7,
+          "PRICE_COMPARABLE_GROUP→NON_MATCH": 119,
+          "SAME_PRODUCT→ABSTAIN": 48,
+          "SAME_PRODUCT→MATCH": 124,
+          "SAME_PRODUCT→NON_MATCH": 7
+        }
+      },
+      "generalisation": {
+        "sans_annotation": {
+          "scope": "TOUS",
+          "paires_annotees_evaluees": 279,
+          "automatique": {
+            "precision": 0.8983,
+            "rappel": 0.7361,
+            "f1": 0.8092,
+            "tp": 53,
+            "fp": 6,
+            "fn": 19,
+            "tn": 201
+          },
+          "decisif": {
+            "precision": 0.8983,
+            "rappel": 0.9636,
+            "f1": 0.9298,
+            "tp": 53,
+            "fp": 6,
+            "fn": 2,
+            "tn": 68
+          },
+          "abstentions_sur_annotees": 150,
+          "taux_abstention": 0.5376,
+          "abstentions_totales": 487,
+          "matchs_proposes_total": 144,
+          "confusion": {
+            "NOT_SAME_PRODUCT→ABSTAIN": 63,
+            "NOT_SAME_PRODUCT→MATCH": 2,
+            "NOT_SAME_PRODUCT→NON_MATCH": 21,
+            "PRICE_COMPARABLE_GROUP→ABSTAIN": 70,
+            "PRICE_COMPARABLE_GROUP→MATCH": 4,
+            "PRICE_COMPARABLE_GROUP→NON_MATCH": 47,
+            "SAME_PRODUCT→ABSTAIN": 17,
+            "SAME_PRODUCT→MATCH": 53,
+            "SAME_PRODUCT→NON_MATCH": 2
+          }
+        },
+        "avec_annotation": {
+          "scope": "TOUS",
+          "paires_annotees_evaluees": 279,
+          "automatique": {
+            "precision": 0.8983,
+            "rappel": 0.7361,
+            "f1": 0.8092,
+            "tp": 53,
+            "fp": 6,
+            "fn": 19,
+            "tn": 201
+          },
+          "decisif": {
+            "precision": 0.8983,
+            "rappel": 0.9636,
+            "f1": 0.9298,
+            "tp": 53,
+            "fp": 6,
+            "fn": 2,
+            "tn": 68
+          },
+          "abstentions_sur_annotees": 150,
+          "taux_abstention": 0.5376,
+          "abstentions_totales": 431,
+          "matchs_proposes_total": 174,
+          "confusion": {
+            "NOT_SAME_PRODUCT→ABSTAIN": 63,
+            "NOT_SAME_PRODUCT→MATCH": 2,
+            "NOT_SAME_PRODUCT→NON_MATCH": 21,
+            "PRICE_COMPARABLE_GROUP→ABSTAIN": 70,
+            "PRICE_COMPARABLE_GROUP→MATCH": 4,
+            "PRICE_COMPARABLE_GROUP→NON_MATCH": 47,
+            "SAME_PRODUCT→ABSTAIN": 17,
+            "SAME_PRODUCT→MATCH": 53,
+            "SAME_PRODUCT→NON_MATCH": 2
+          }
+        },
+        "taille_apprentissage": 418,
+        "taille_test": 279
+      },
+      "referentiels": {
+        "referentiels": 133,
+        "offres_couvertes": 266,
+        "offres_scope": 2000,
+        "taux_couverture": 0.133,
+        "distribution_tailles": {
+          "2": 133
+        },
+        "violations_une_offre_par_site": 0,
+        "coherence_verite_terrain": {
+          "memes_produits_regroupes": 121,
+          "memes_produits_separes": 58,
+          "produits_distincts_separes": 513,
+          "produits_distincts_fusionnes": 5
+        }
+      }
+    },
+    "02_fellegi_sunter": {
+      "famille": "record linkage probabiliste",
+      "blocking": {
+        "scope": "TOUS",
+        "paires_possibles": 1281408,
+        "paires_candidates": 13088,
+        "reduction_ratio": 0.989786,
+        "vrais_matchs_connus": 179,
+        "vrais_matchs_retenus": 173,
+        "pairs_completeness": 0.9665,
+        "paires_annotees_retenues": 686,
+        "paires_annotees_total": 697,
+        "pairs_quality_sur_annotees": 0.2522,
+        "candidates_non_annotees": 12402
+      },
+      "froid": {
+        "scope": "TOUS",
+        "paires_annotees_evaluees": 697,
+        "automatique": {
+          "precision": 0.4497,
+          "rappel": 0.3743,
+          "f1": 0.4085,
+          "tp": 67,
+          "fp": 82,
+          "fn": 112,
+          "tn": 436
+        },
+        "decisif": {
+          "precision": 0.4497,
+          "rappel": 0.8375,
+          "f1": 0.5852,
+          "tp": 67,
+          "fp": 82,
+          "fn": 13,
+          "tn": 235
+        },
+        "abstentions_sur_annotees": 300,
+        "taux_abstention": 0.4304,
+        "abstentions_totales": 1082,
+        "matchs_proposes_total": 290,
+        "confusion": {
+          "NOT_SAME_PRODUCT→ABSTAIN": 47,
+          "NOT_SAME_PRODUCT→MATCH": 16,
+          "NOT_SAME_PRODUCT→NON_MATCH": 154,
+          "PRICE_COMPARABLE_GROUP→ABSTAIN": 154,
+          "PRICE_COMPARABLE_GROUP→MATCH": 66,
+          "PRICE_COMPARABLE_GROUP→NON_MATCH": 81,
+          "SAME_PRODUCT→ABSTAIN": 99,
+          "SAME_PRODUCT→MATCH": 67,
+          "SAME_PRODUCT→NON_MATCH": 13
+        }
+      },
+      "generalisation": {
+        "sans_annotation": {
+          "scope": "TOUS",
+          "paires_annotees_evaluees": 279,
+          "automatique": {
+            "precision": 0.4407,
+            "rappel": 0.3611,
+            "f1": 0.3969,
+            "tp": 26,
+            "fp": 33,
+            "fn": 46,
+            "tn": 174
+          },
+          "decisif": {
+            "precision": 0.4407,
+            "rappel": 0.8667,
+            "f1": 0.5843,
+            "tp": 26,
+            "fp": 33,
+            "fn": 4,
+            "tn": 95
+          },
+          "abstentions_sur_annotees": 121,
+          "taux_abstention": 0.4337,
+          "abstentions_totales": 1082,
+          "matchs_proposes_total": 290,
+          "confusion": {
+            "NOT_SAME_PRODUCT→ABSTAIN": 22,
+            "NOT_SAME_PRODUCT→MATCH": 7,
+            "NOT_SAME_PRODUCT→NON_MATCH": 57,
+            "PRICE_COMPARABLE_GROUP→ABSTAIN": 57,
+            "PRICE_COMPARABLE_GROUP→MATCH": 26,
+            "PRICE_COMPARABLE_GROUP→NON_MATCH": 38,
+            "SAME_PRODUCT→ABSTAIN": 42,
+            "SAME_PRODUCT→MATCH": 26,
+            "SAME_PRODUCT→NON_MATCH": 4
+          }
+        },
+        "avec_annotation": {
+          "scope": "TOUS",
+          "paires_annotees_evaluees": 279,
+          "automatique": {
+            "precision": 0.6957,
+            "rappel": 0.6667,
+            "f1": 0.6809,
+            "tp": 48,
+            "fp": 21,
+            "fn": 24,
+            "tn": 186
+          },
+          "decisif": {
+            "precision": 0.6957,
+            "rappel": 0.9231,
+            "f1": 0.7934,
+            "tp": 48,
+            "fp": 21,
+            "fn": 4,
+            "tn": 93
+          },
+          "abstentions_sur_annotees": 113,
+          "taux_abstention": 0.405,
+          "abstentions_totales": 912,
+          "matchs_proposes_total": 346,
+          "confusion": {
+            "NOT_SAME_PRODUCT→ABSTAIN": 26,
+            "NOT_SAME_PRODUCT→MATCH": 3,
+            "NOT_SAME_PRODUCT→NON_MATCH": 57,
+            "PRICE_COMPARABLE_GROUP→ABSTAIN": 67,
+            "PRICE_COMPARABLE_GROUP→MATCH": 18,
+            "PRICE_COMPARABLE_GROUP→NON_MATCH": 36,
+            "SAME_PRODUCT→ABSTAIN": 20,
+            "SAME_PRODUCT→MATCH": 48,
+            "SAME_PRODUCT→NON_MATCH": 4
+          }
+        },
+        "taille_apprentissage": 418,
+        "taille_test": 279
+      },
+      "referentiels": {
+        "referentiels": 123,
+        "offres_couvertes": 246,
+        "offres_scope": 2000,
+        "taux_couverture": 0.123,
+        "distribution_tailles": {
+          "2": 123
+        },
+        "violations_une_offre_par_site": 0,
+        "coherence_verite_terrain": {
+          "memes_produits_regroupes": 54,
+          "memes_produits_separes": 125,
+          "produits_distincts_separes": 490,
+          "produits_distincts_fusionnes": 28
+        }
+      }
+    },
+    "03_neuronal": {
+      "famille": "plongements sémantiques",
+      "blocking": {
+        "scope": "TOUS",
+        "paires_possibles": 1281408,
+        "paires_candidates": 52400,
+        "reduction_ratio": 0.959107,
+        "vrais_matchs_connus": 179,
+        "vrais_matchs_retenus": 171,
+        "pairs_completeness": 0.9553,
+        "paires_annotees_retenues": 554,
+        "paires_annotees_total": 697,
+        "pairs_quality_sur_annotees": 0.3087,
+        "candidates_non_annotees": 51846
+      },
+      "froid": {
+        "scope": "TOUS",
+        "paires_annotees_evaluees": 697,
+        "automatique": {
+          "precision": 0.8049,
+          "rappel": 0.3687,
+          "f1": 0.5057,
+          "tp": 66,
+          "fp": 16,
+          "fn": 113,
+          "tn": 502
+        },
+        "decisif": {
+          "precision": 0.8049,
+          "rappel": 0.8571,
+          "f1": 0.8302,
+          "tp": 66,
+          "fp": 16,
+          "fn": 11,
+          "tn": 160
+        },
+        "abstentions_sur_annotees": 444,
+        "taux_abstention": 0.637,
+        "abstentions_totales": 32385,
+        "matchs_proposes_total": 285,
+        "confusion": {
+          "NOT_SAME_PRODUCT→ABSTAIN": 123,
+          "NOT_SAME_PRODUCT→MATCH": 5,
+          "NOT_SAME_PRODUCT→NON_MATCH": 89,
+          "PRICE_COMPARABLE_GROUP→ABSTAIN": 219,
+          "PRICE_COMPARABLE_GROUP→MATCH": 11,
+          "PRICE_COMPARABLE_GROUP→NON_MATCH": 71,
+          "SAME_PRODUCT→ABSTAIN": 102,
+          "SAME_PRODUCT→MATCH": 66,
+          "SAME_PRODUCT→NON_MATCH": 11
+        }
+      },
+      "generalisation": {
+        "sans_annotation": {
+          "scope": "TOUS",
+          "paires_annotees_evaluees": 279,
+          "automatique": {
+            "precision": 0.8056,
+            "rappel": 0.4028,
+            "f1": 0.537,
+            "tp": 29,
+            "fp": 7,
+            "fn": 43,
+            "tn": 200
+          },
+          "decisif": {
+            "precision": 0.8056,
+            "rappel": 0.9062,
+            "f1": 0.8529,
+            "tp": 29,
+            "fp": 7,
+            "fn": 3,
+            "tn": 72
+          },
+          "abstentions_sur_annotees": 168,
+          "taux_abstention": 0.6022,
+          "abstentions_totales": 32385,
+          "matchs_proposes_total": 285,
+          "confusion": {
+            "NOT_SAME_PRODUCT→ABSTAIN": 40,
+            "NOT_SAME_PRODUCT→MATCH": 2,
+            "NOT_SAME_PRODUCT→NON_MATCH": 44,
+            "PRICE_COMPARABLE_GROUP→ABSTAIN": 88,
+            "PRICE_COMPARABLE_GROUP→MATCH": 5,
+            "PRICE_COMPARABLE_GROUP→NON_MATCH": 28,
+            "SAME_PRODUCT→ABSTAIN": 40,
+            "SAME_PRODUCT→MATCH": 29,
+            "SAME_PRODUCT→NON_MATCH": 3
+          }
+        },
+        "avec_annotation": {
+          "scope": "TOUS",
+          "paires_annotees_evaluees": 279,
+          "automatique": {
+            "precision": 0.5679,
+            "rappel": 0.6389,
+            "f1": 0.6013,
+            "tp": 46,
+            "fp": 35,
+            "fn": 26,
+            "tn": 172
+          },
+          "decisif": {
+            "precision": 0.5679,
+            "rappel": 0.8846,
+            "f1": 0.6917,
+            "tp": 46,
+            "fp": 35,
+            "fn": 6,
+            "tn": 92
+          },
+          "abstentions_sur_annotees": 100,
+          "taux_abstention": 0.3584,
+          "abstentions_totales": 20984,
+          "matchs_proposes_total": 3035,
+          "confusion": {
+            "NOT_SAME_PRODUCT→ABSTAIN": 23,
+            "NOT_SAME_PRODUCT→MATCH": 7,
+            "NOT_SAME_PRODUCT→NON_MATCH": 56,
+            "PRICE_COMPARABLE_GROUP→ABSTAIN": 57,
+            "PRICE_COMPARABLE_GROUP→MATCH": 28,
+            "PRICE_COMPARABLE_GROUP→NON_MATCH": 36,
+            "SAME_PRODUCT→ABSTAIN": 20,
+            "SAME_PRODUCT→MATCH": 46,
+            "SAME_PRODUCT→NON_MATCH": 6
+          }
+        },
+        "taille_apprentissage": 418,
+        "taille_test": 279
+      },
+      "referentiels": {
+        "referentiels": 285,
+        "offres_couvertes": 570,
+        "offres_scope": 2000,
+        "taux_couverture": 0.285,
+        "distribution_tailles": {
+          "2": 285
+        },
+        "violations_une_offre_par_site": 0,
+        "coherence_verite_terrain": {
+          "memes_produits_regroupes": 66,
+          "memes_produits_separes": 113,
+          "produits_distincts_separes": 502,
+          "produits_distincts_fusionnes": 16
+        }
+      }
+    }
+  },
+  "complementarite": {
+    "trouves_par_les_trois": 27,
+    "exclusifs": {
+      "1 — connaissance métier": 50,
+      "2 — Fellegi-Sunter": 9,
+      "3 — plongements": 9
+    },
+    "union": 149,
+    "total_matchs": 179
+  },
+  "stabilite_inter_runs": [
+    {
+      "pipeline": "1 — connaissance métier",
+      "paires comparées": 572,
+      "verdicts identiques": 411,
+      "verdicts basculés": 161,
+      "stabilité": 0.7185,
+      "décisions humaines retrouvées": "41%"
+    },
+    {
+      "pipeline": "2 — Fellegi-Sunter",
+      "paires comparées": 650,
+      "verdicts identiques": 410,
+      "verdicts basculés": 240,
+      "stabilité": 0.6308,
+      "décisions humaines retrouvées": "aucune mémoire"
+    },
+    {
+      "pipeline": "3 — plongements",
+      "paires comparées": 498,
+      "verdicts identiques": 451,
+      "verdicts basculés": 47,
+      "stabilité": 0.9056,
+      "décisions humaines retrouvées": "aucune mémoire"
+    }
+  ],
+  "survie_annotations": {
+    "decisions": 697,
+    "decisions_retrouvees": 287,
+    "perdues_identite_modifiee": 372,
+    "perdues_offre_disparue": 38,
+    "taux_survie": 0.4118
+  }
+}

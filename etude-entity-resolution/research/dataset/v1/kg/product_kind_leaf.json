@@ -1,0 +1,1502 @@
+[
+  {
+    "product_kind": "absorbeur_humidite",
+    "canonical_category_id": 17,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "accessoire_cheveux",
+    "canonical_category_id": 13,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "accessoire_linge",
+    "canonical_category_id": 17,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "accessoire_visage",
+    "canonical_category_id": 48,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "ampoule",
+    "canonical_category_id": 17,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "anchois",
+    "canonical_category_id": 6,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "anellini",
+    "canonical_category_id": 68,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "anticalcaire",
+    "canonical_category_id": 17,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "apres_rasage",
+    "canonical_category_id": 70,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "apres_shampooing",
+    "canonical_category_id": 13,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "artichaut",
+    "canonical_category_id": 7,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "aspirateur",
+    "canonical_category_id": 17,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "assouplissant",
+    "canonical_category_id": 17,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "baba_ghanouj",
+    "canonical_category_id": 7,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "bain_de_bouche",
+    "canonical_category_id": 47,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "bain_huile",
+    "canonical_category_id": 13,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "balai",
+    "canonical_category_id": 17,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "bandes_epilation",
+    "canonical_category_id": 70,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "barre",
+    "canonical_category_id": 68,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "base_maquillage",
+    "canonical_category_id": 50,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "beurre",
+    "canonical_category_id": 4,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "bicarbonate",
+    "canonical_category_id": 17,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "biere",
+    "canonical_category_id": 11,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "biscotte",
+    "canonical_category_id": 79,
+    "purity": 0.8863636
+  },
+  {
+    "product_kind": "blanchissant",
+    "canonical_category_id": 17,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "blush",
+    "canonical_category_id": 50,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "boisson_energisante",
+    "canonical_category_id": 11,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "boisson_instantanee",
+    "canonical_category_id": 11,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "boisson_maltee",
+    "canonical_category_id": 11,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "boisson_vegetale",
+    "canonical_category_id": 68,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "bonbon",
+    "canonical_category_id": 65,
+    "purity": 0.969163
+  },
+  {
+    "product_kind": "borghol",
+    "canonical_category_id": 5,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "boulettes_sardine",
+    "canonical_category_id": 6,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "boutargue_thon",
+    "canonical_category_id": 6,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "brosse_a_dents",
+    "canonical_category_id": 47,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "brossette_interdentaire",
+    "canonical_category_id": 47,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "brume",
+    "canonical_category_id": 57,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "bruschetta",
+    "canonical_category_id": 63,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "bsissa",
+    "canonical_category_id": 68,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "cafe",
+    "canonical_category_id": 68,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "cake",
+    "canonical_category_id": 64,
+    "purity": 0.9880952
+  },
+  {
+    "product_kind": "cannelloni",
+    "canonical_category_id": 5,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "capres",
+    "canonical_category_id": 7,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "champignon",
+    "canonical_category_id": 68,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "chewing_gum",
+    "canonical_category_id": 65,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "chips",
+    "canonical_category_id": 63,
+    "purity": 0.9918699
+  },
+  {
+    "product_kind": "chocolat",
+    "canonical_category_id": 65,
+    "purity": 0.95652175
+  },
+  {
+    "product_kind": "chorba",
+    "canonical_category_id": 5,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "cire_coiffante",
+    "canonical_category_id": 13,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "cire_epilation",
+    "canonical_category_id": 70,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "coffret",
+    "canonical_category_id": 57,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "coloration",
+    "canonical_category_id": 13,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "complement_alimentaire",
+    "canonical_category_id": 68,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "condiment_olive",
+    "canonical_category_id": 7,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "confiture",
+    "canonical_category_id": 78,
+    "purity": 0.92086333
+  },
+  {
+    "product_kind": "contour",
+    "canonical_category_id": 50,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "contour_yeux",
+    "canonical_category_id": 48,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "cornichon",
+    "canonical_category_id": 7,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "correcteur",
+    "canonical_category_id": 50,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "coude",
+    "canonical_category_id": 5,
+    "purity": 0.9354839
+  },
+  {
+    "product_kind": "coupe_ongle",
+    "canonical_category_id": 72,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "couscous",
+    "canonical_category_id": 5,
+    "purity": 0.8888889
+  },
+  {
+    "product_kind": "cracker",
+    "canonical_category_id": 63,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "crayon",
+    "canonical_category_id": 50,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "creme_a_raser",
+    "canonical_category_id": 70,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "creme_balsamique",
+    "canonical_category_id": 7,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "creme_capillaire",
+    "canonical_category_id": 13,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "creme_coiffante",
+    "canonical_category_id": 13,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "creme_corps",
+    "canonical_category_id": 14,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "creme_defrisante",
+    "canonical_category_id": 13,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "creme_epilatoire",
+    "canonical_category_id": 70,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "creme_fraiche",
+    "canonical_category_id": 59,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "creme_oxydante",
+    "canonical_category_id": 13,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "creme_recurer",
+    "canonical_category_id": 17,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "creme_visage",
+    "canonical_category_id": 48,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "deboucheur",
+    "canonical_category_id": 17,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "decolorant",
+    "canonical_category_id": 13,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "defroisseur",
+    "canonical_category_id": 17,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "degraissant",
+    "canonical_category_id": 17,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "demaquillant",
+    "canonical_category_id": 48,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "dentifrice",
+    "canonical_category_id": 47,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "desinfectant",
+    "canonical_category_id": 17,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "desodorisant",
+    "canonical_category_id": 17,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "dessert_lacte",
+    "canonical_category_id": 2,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "detachant",
+    "canonical_category_id": 17,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "diffuseur",
+    "canonical_category_id": 17,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "dissolvant",
+    "canonical_category_id": 72,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "eau",
+    "canonical_category_id": 11,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "eau_cologne",
+    "canonical_category_id": 57,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "eau_javel",
+    "canonical_category_id": 17,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "eau_micellaire",
+    "canonical_category_id": 48,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "eau_parfum",
+    "canonical_category_id": 57,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "eau_toilette",
+    "canonical_category_id": 57,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "epice_simple",
+    "canonical_category_id": 7,
+    "purity": 0.96410257
+  },
+  {
+    "product_kind": "epilateur_electrique",
+    "canonical_category_id": 70,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "epilateur_lumiere_pulsee",
+    "canonical_category_id": 70,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "eponge",
+    "canonical_category_id": 17,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "escargot",
+    "canonical_category_id": 5,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "eyeliner",
+    "canonical_category_id": 50,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "fard_paupiere",
+    "canonical_category_id": 50,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "farfalle",
+    "canonical_category_id": 5,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "farine",
+    "canonical_category_id": 68,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "farine_patisserie",
+    "canonical_category_id": 66,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "faux_cils",
+    "canonical_category_id": 50,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "fell",
+    "canonical_category_id": 5,
+    "purity": 0.95238096
+  },
+  {
+    "product_kind": "fil_dentaire",
+    "canonical_category_id": 47,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "filet_sardine",
+    "canonical_category_id": 6,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "filet_thon",
+    "canonical_category_id": 6,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "film_menager",
+    "canonical_category_id": 17,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "flamengo",
+    "canonical_category_id": 5,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "fond_teint",
+    "canonical_category_id": 50,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "fric",
+    "canonical_category_id": 5,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "frites",
+    "canonical_category_id": 12,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "fromage",
+    "canonical_category_id": 3,
+    "purity": 0.9144144
+  },
+  {
+    "product_kind": "fromage_en_boules",
+    "canonical_category_id": 3,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "fromage_en_cubes",
+    "canonical_category_id": 3,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "fromage_en_tranches",
+    "canonical_category_id": 3,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "fromage_fondu",
+    "canonical_category_id": 3,
+    "purity": 0.9166667
+  },
+  {
+    "product_kind": "fromage_rape",
+    "canonical_category_id": 3,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "fruits_surgeles",
+    "canonical_category_id": 12,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "gant",
+    "canonical_category_id": 17,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "gaufrette",
+    "canonical_category_id": 64,
+    "purity": 0.9768786
+  },
+  {
+    "product_kind": "gel_a_raser",
+    "canonical_category_id": 70,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "gel_coiffant",
+    "canonical_category_id": 13,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "gel_douche",
+    "canonical_category_id": 14,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "gel_mains",
+    "canonical_category_id": 14,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "gel_nettoyant",
+    "canonical_category_id": 48,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "glace",
+    "canonical_category_id": 12,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "gloss",
+    "canonical_category_id": 50,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "gommage",
+    "canonical_category_id": 48,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "gressin",
+    "canonical_category_id": 63,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "harissa",
+    "canonical_category_id": 7,
+    "purity": 0.99122804
+  },
+  {
+    "product_kind": "highlighter",
+    "canonical_category_id": 50,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "hlelem",
+    "canonical_category_id": 5,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "hors_scope_cheveux",
+    "canonical_category_id": 13,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "huile",
+    "canonical_category_id": 68,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "huile_aromatisee",
+    "canonical_category_id": 8,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "huile_capillaire",
+    "canonical_category_id": 13,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "huile_colza",
+    "canonical_category_id": 8,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "huile_friture",
+    "canonical_category_id": 8,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "huile_grignons_olive",
+    "canonical_category_id": 8,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "huile_mais",
+    "canonical_category_id": 8,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "huile_olive",
+    "canonical_category_id": 8,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "huile_olive_extra_vierge",
+    "canonical_category_id": 8,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "huile_pomace",
+    "canonical_category_id": 8,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "huile_sesame",
+    "canonical_category_id": 7,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "huile_tournesol",
+    "canonical_category_id": 8,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "huile_vegetale",
+    "canonical_category_id": 8,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "insecticide",
+    "canonical_category_id": 17,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "instrument_manucure",
+    "canonical_category_id": 72,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "jus",
+    "canonical_category_id": 11,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "ketchup",
+    "canonical_category_id": 7,
+    "purity": 0.95
+  },
+  {
+    "product_kind": "lames_recharge",
+    "canonical_category_id": 70,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "laque",
+    "canonical_category_id": 13,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "lasagne",
+    "canonical_category_id": 5,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "lave_vitre",
+    "canonical_category_id": 17,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "leben",
+    "canonical_category_id": 1,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "legume_frais",
+    "canonical_category_id": 68,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "legume_surgele",
+    "canonical_category_id": 12,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "legumineuse",
+    "canonical_category_id": 68,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "lessive",
+    "canonical_category_id": 17,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "lime_ongle",
+    "canonical_category_id": 72,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "lingette",
+    "canonical_category_id": 17,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "linguine",
+    "canonical_category_id": 5,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "lip_liner",
+    "canonical_category_id": 50,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "liquide_vaisselle",
+    "canonical_category_id": 17,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "lustrant",
+    "canonical_category_id": 17,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "maccheroni",
+    "canonical_category_id": 68,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "maglietta",
+    "canonical_category_id": 5,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "maquereau",
+    "canonical_category_id": 6,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "margarine",
+    "canonical_category_id": 4,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "mascara",
+    "canonical_category_id": 50,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "masque",
+    "canonical_category_id": 48,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "masque_capillaire",
+    "canonical_category_id": 13,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "mayonnaise",
+    "canonical_category_id": 7,
+    "purity": 0.97183096
+  },
+  {
+    "product_kind": "melange_epices",
+    "canonical_category_id": 7,
+    "purity": 0.9818182
+  },
+  {
+    "product_kind": "melasse",
+    "canonical_category_id": 7,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "melthouth",
+    "canonical_category_id": 5,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "mhammes",
+    "canonical_category_id": 5,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "mhamsa",
+    "canonical_category_id": 5,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "miel",
+    "canonical_category_id": 78,
+    "purity": 0.93406594
+  },
+  {
+    "product_kind": "millet",
+    "canonical_category_id": 5,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "mouchoir",
+    "canonical_category_id": 73,
+    "purity": 0.9736842
+  },
+  {
+    "product_kind": "mousse_a_raser",
+    "canonical_category_id": 70,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "mousse_capillaire",
+    "canonical_category_id": 13,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "mousse_nettoyante",
+    "canonical_category_id": 48,
+    "purity": 0.9
+  },
+  {
+    "product_kind": "moutarde",
+    "canonical_category_id": 7,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "muesli",
+    "canonical_category_id": 79,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "nail_art",
+    "canonical_category_id": 72,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "nettoyant",
+    "canonical_category_id": 17,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "nettoyant_wc",
+    "canonical_category_id": 17,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "nettoyeur_de_langue",
+    "canonical_category_id": 47,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "nouasser",
+    "canonical_category_id": 5,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "oignon_confit",
+    "canonical_category_id": 7,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "oil_replacement",
+    "canonical_category_id": 13,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "orge",
+    "canonical_category_id": 5,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "paillasson",
+    "canonical_category_id": 17,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "pain_croustillant",
+    "canonical_category_id": 63,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "papier_toilette",
+    "canonical_category_id": 73,
+    "purity": 0.9459459
+  },
+  {
+    "product_kind": "parfum",
+    "canonical_category_id": 57,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "pate",
+    "canonical_category_id": 5,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "pate_a_tartiner",
+    "canonical_category_id": 61,
+    "purity": 0.94174755
+  },
+  {
+    "product_kind": "pate_surgelee",
+    "canonical_category_id": 12,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "patisserie",
+    "canonical_category_id": 64,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "pedicure",
+    "canonical_category_id": 72,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "penne",
+    "canonical_category_id": 5,
+    "purity": 0.81395346
+  },
+  {
+    "product_kind": "piment_condiment",
+    "canonical_category_id": 7,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "poivre",
+    "canonical_category_id": 7,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "popcorn",
+    "canonical_category_id": 63,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "pot_epices",
+    "canonical_category_id": 7,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "poubelle",
+    "canonical_category_id": 17,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "poudre",
+    "canonical_category_id": 50,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "preparation",
+    "canonical_category_id": 66,
+    "purity": 0.9345238
+  },
+  {
+    "product_kind": "preparation_gateau",
+    "canonical_category_id": 66,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "pretzel",
+    "canonical_category_id": 63,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "purificateur_air",
+    "canonical_category_id": 17,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "raib",
+    "canonical_category_id": 1,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "rangement",
+    "canonical_category_id": 17,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "rasoir_electrique",
+    "canonical_category_id": 70,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "rasoir_jetable",
+    "canonical_category_id": 70,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "rasoir_rechargeable",
+    "canonical_category_id": 70,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "recharge_brosse_electrique",
+    "canonical_category_id": 47,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "rechta",
+    "canonical_category_id": 5,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "repassage",
+    "canonical_category_id": 17,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "revitalisant",
+    "canonical_category_id": 13,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "riz",
+    "canonical_category_id": 5,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "rouge_levres",
+    "canonical_category_id": 50,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "sardine",
+    "canonical_category_id": 6,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "sauce_ail",
+    "canonical_category_id": 7,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "sauce_algerienne",
+    "canonical_category_id": 7,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "sauce_arrabbiata",
+    "canonical_category_id": 7,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "sauce_asie_generique",
+    "canonical_category_id": 7,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "sauce_barbecue",
+    "canonical_category_id": 7,
+    "purity": 0.9285714
+  },
+  {
+    "product_kind": "sauce_bolognaise",
+    "canonical_category_id": 7,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "sauce_burger",
+    "canonical_category_id": 7,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "sauce_chili",
+    "canonical_category_id": 7,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "sauce_condiment_generique",
+    "canonical_category_id": 7,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "sauce_curry",
+    "canonical_category_id": 7,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "sauce_hoisin",
+    "canonical_category_id": 7,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "sauce_kebab",
+    "canonical_category_id": 7,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "sauce_mexicaine",
+    "canonical_category_id": 7,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "sauce_oyster",
+    "canonical_category_id": 7,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "sauce_pasta",
+    "canonical_category_id": 7,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "sauce_pesto",
+    "canonical_category_id": 7,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "sauce_piquante",
+    "canonical_category_id": 7,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "sauce_pizza",
+    "canonical_category_id": 7,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "sauce_poisson",
+    "canonical_category_id": 7,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "sauce_poivres",
+    "canonical_category_id": 7,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "sauce_samourai",
+    "canonical_category_id": 7,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "sauce_soja",
+    "canonical_category_id": 7,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "sauce_tartare",
+    "canonical_category_id": 7,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "sauce_teriyaki",
+    "canonical_category_id": 7,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "sauce_tomate",
+    "canonical_category_id": 7,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "sauce_viande",
+    "canonical_category_id": 7,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "savon",
+    "canonical_category_id": 14,
+    "purity": 0.85011184
+  },
+  {
+    "product_kind": "seau",
+    "canonical_category_id": 17,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "sel",
+    "canonical_category_id": 7,
+    "purity": 0.8181818
+  },
+  {
+    "product_kind": "semoule",
+    "canonical_category_id": 5,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "serum",
+    "canonical_category_id": 48,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "serum_capillaire",
+    "canonical_category_id": 13,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "serviette",
+    "canonical_category_id": 73,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "shampooing",
+    "canonical_category_id": 13,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "shampooing_sec",
+    "canonical_category_id": 13,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "sirop",
+    "canonical_category_id": 11,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "snack_aperitif",
+    "canonical_category_id": 63,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "soda",
+    "canonical_category_id": 11,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "soin_ongles",
+    "canonical_category_id": 72,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "soin_sans_rincage",
+    "canonical_category_id": 13,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "soupe",
+    "canonical_category_id": 5,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "sourcil",
+    "canonical_category_id": 50,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "spaghetti",
+    "canonical_category_id": 5,
+    "purity": 0.8888889
+  },
+  {
+    "product_kind": "spray_capillaire",
+    "canonical_category_id": 13,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "sucre",
+    "canonical_category_id": 74,
+    "purity": 0.86206895
+  },
+  {
+    "product_kind": "tablette_chocolat",
+    "canonical_category_id": 65,
+    "purity": 0.837963
+  },
+  {
+    "product_kind": "tagliatelle",
+    "canonical_category_id": 5,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "tartelette",
+    "canonical_category_id": 64,
+    "purity": 0.98734176
+  },
+  {
+    "product_kind": "the",
+    "canonical_category_id": 83,
+    "purity": 0.9230769
+  },
+  {
+    "product_kind": "the_glace",
+    "canonical_category_id": 11,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "thon_entier",
+    "canonical_category_id": 6,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "thon_miettes",
+    "canonical_category_id": 6,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "thon_morceaux",
+    "canonical_category_id": 6,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "tomate_sechee",
+    "canonical_category_id": 7,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "tondeuse_barbe",
+    "canonical_category_id": 70,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "tondeuse_cheveux",
+    "canonical_category_id": 70,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "tondeuse_precision",
+    "canonical_category_id": 70,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "tonique",
+    "canonical_category_id": 48,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "tortilla",
+    "canonical_category_id": 63,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "vermicelle",
+    "canonical_category_id": 5,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "vernis",
+    "canonical_category_id": 72,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "viennoiserie",
+    "canonical_category_id": 12,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "vinaigre_aromatise",
+    "canonical_category_id": 7,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "vinaigre_balsamique",
+    "canonical_category_id": 7,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "vinaigre_blanc",
+    "canonical_category_id": 7,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "vinaigre_cidre",
+    "canonical_category_id": 7,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "vinaigre_naturel",
+    "canonical_category_id": 7,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "vinaigre_riz",
+    "canonical_category_id": 7,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "vinaigre_salade",
+    "canonical_category_id": 7,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "vinaigrette",
+    "canonical_category_id": 7,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "yaourt",
+    "canonical_category_id": 2,
+    "purity": 1.0
+  },
+  {
+    "product_kind": "yaourt_a_boire",
+    "canonical_category_id": 2,
+    "purity": 1.0
+  }
+]

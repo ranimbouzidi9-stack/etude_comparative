@@ -1,0 +1,27 @@
+{
+  "run2": {
+    "offres": 2183,
+    "candidates": 719,
+    "annotations_retrouvees": 287,
+    "annotations_total": 697
+  },
+  "paires_candidates": 772,
+  "par_scope": {
+    "alimentaire.epicerie_salee.huiles": 97,
+    "alimentaire.epicerie_salee.conserves_poisson": 189,
+    "alimentaire.epicerie_salee.sauces_assaisonnements": 135,
+    "hygiene_beaute.dentaire": 351
+  },
+  "regimes": [
+    "froid",
+    "memoire_complete",
+    "generalisation"
+  ],
+  "lignes_predictions": 2316,
+  "split_generalisation": {
+    "apprentissage": 418,
+    "test": 279,
+    "test_ratio": 0.4,
+    "seed": 42
+  }
+}

@@ -1,0 +1,1202 @@
+[
+  {
+    "canonical_code_pattern": "*",
+    "attribute_name": "base_produit",
+    "policy": "HARD_MATCH",
+    "different_value_policy": "HARD_MATCH",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": true,
+    "price_group_allowed": false,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "*",
+    "attribute_name": "bio",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": "5.00"
+  },
+  {
+    "canonical_code_pattern": "*",
+    "attribute_name": "composition",
+    "policy": "REVIEW_REQUIRED",
+    "different_value_policy": "REVIEW_REQUIRED",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": false,
+    "price_group_allowed": false,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "*",
+    "attribute_name": "saveur",
+    "policy": "REVIEW_REQUIRED",
+    "different_value_policy": "REVIEW_REQUIRED",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": "5.00"
+  },
+  {
+    "canonical_code_pattern": "*",
+    "attribute_name": "sous_type",
+    "policy": "REVIEW_REQUIRED",
+    "different_value_policy": "REVIEW_REQUIRED",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": false,
+    "price_group_allowed": false,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "*",
+    "attribute_name": "variant_signature",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": "5.00"
+  },
+  {
+    "canonical_code_pattern": "*",
+    "attribute_name": "variante",
+    "policy": "REVIEW_REQUIRED",
+    "different_value_policy": "REVIEW_REQUIRED",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": false,
+    "price_group_allowed": false,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire",
+    "attribute_name": "format",
+    "policy": "HARD_MATCH",
+    "different_value_policy": "HARD_MATCH",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": false,
+    "price_group_allowed": false,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire",
+    "attribute_name": "forme",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": "5.00"
+  },
+  {
+    "canonical_code_pattern": "alimentaire",
+    "attribute_name": "fruit",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": "5.00"
+  },
+  {
+    "canonical_code_pattern": "alimentaire",
+    "attribute_name": "huile_type",
+    "policy": "HARD_MATCH",
+    "different_value_policy": "HARD_MATCH",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": false,
+    "price_group_allowed": false,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire",
+    "attribute_name": "lot_pack",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": "5.00"
+  },
+  {
+    "canonical_code_pattern": "alimentaire",
+    "attribute_name": "nutrition",
+    "policy": "HARD_MATCH",
+    "different_value_policy": "HARD_MATCH",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": false,
+    "price_group_allowed": false,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire",
+    "attribute_name": "price_impact_variant",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": "5.00"
+  },
+  {
+    "canonical_code_pattern": "alimentaire",
+    "attribute_name": "sans_sel",
+    "policy": "HARD_MATCH",
+    "different_value_policy": "HARD_MATCH",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": false,
+    "price_group_allowed": false,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire",
+    "attribute_name": "sans_sucre",
+    "policy": "HARD_MATCH",
+    "different_value_policy": "HARD_MATCH",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": false,
+    "price_group_allowed": false,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire",
+    "attribute_name": "structure",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": "5.00"
+  },
+  {
+    "canonical_code_pattern": "alimentaire",
+    "attribute_name": "type_chocolat",
+    "policy": "HARD_MATCH",
+    "different_value_policy": "HARD_MATCH",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": false,
+    "price_group_allowed": false,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire",
+    "attribute_name": "type_sucre",
+    "policy": "HARD_MATCH",
+    "different_value_policy": "HARD_MATCH",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": false,
+    "price_group_allowed": false,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire",
+    "attribute_name": "usage",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": "5.00"
+  },
+  {
+    "canonical_code_pattern": "alimentaire.bio_dietetique",
+    "attribute_name": "sous_type",
+    "policy": "HARD_MATCH",
+    "different_value_policy": "HARD_MATCH",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": false,
+    "price_group_allowed": false,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.boissons",
+    "attribute_name": "saveur",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.boissons",
+    "attribute_name": "sous_type",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.boissons",
+    "attribute_name": "variant_signature",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.cremerie",
+    "attribute_name": "composition",
+    "policy": "PRICE_IMPACT",
+    "different_value_policy": "PRICE_IMPACT",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": false,
+    "price_group_allowed": false,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.cremerie",
+    "attribute_name": "format",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.cremerie",
+    "attribute_name": "forme",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.cremerie",
+    "attribute_name": "sans_lactose",
+    "policy": "PRICE_IMPACT",
+    "different_value_policy": "PRICE_IMPACT",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": false,
+    "price_group_allowed": false,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.cremerie",
+    "attribute_name": "saveur",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": "5.00"
+  },
+  {
+    "canonical_code_pattern": "alimentaire.cremerie",
+    "attribute_name": "sous_type",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.cremerie",
+    "attribute_name": "texture_yaourt",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": "5.00"
+  },
+  {
+    "canonical_code_pattern": "alimentaire.cremerie",
+    "attribute_name": "type_yaourt",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": "5.00"
+  },
+  {
+    "canonical_code_pattern": "alimentaire.cremerie",
+    "attribute_name": "variant_signature",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.cremerie.fromage",
+    "attribute_name": "composition",
+    "policy": "HARD_MATCH",
+    "different_value_policy": "HARD_MATCH",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": false,
+    "price_group_allowed": false,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.cremerie.fromage",
+    "attribute_name": "deg_palet",
+    "policy": "HARD_MATCH",
+    "different_value_policy": "HARD_MATCH",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": false,
+    "price_group_allowed": false,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.cremerie.fromage",
+    "attribute_name": "forme",
+    "policy": "HARD_MATCH",
+    "different_value_policy": "HARD_MATCH",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": false,
+    "price_group_allowed": false,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.cremerie.fromage",
+    "attribute_name": "gout",
+    "policy": "HARD_MATCH",
+    "different_value_policy": "HARD_MATCH",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": false,
+    "price_group_allowed": false,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.cremerie.fromage",
+    "attribute_name": "nutrition",
+    "policy": "HARD_MATCH",
+    "different_value_policy": "HARD_MATCH",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": false,
+    "price_group_allowed": false,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.cremerie.fromage",
+    "attribute_name": "preparation_alimentaire",
+    "policy": "HARD_MATCH",
+    "different_value_policy": "HARD_MATCH",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": false,
+    "price_group_allowed": false,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.cremerie.fromage",
+    "attribute_name": "saveur",
+    "policy": "HARD_MATCH",
+    "different_value_policy": "HARD_MATCH",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": false,
+    "price_group_allowed": false,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.cremerie.fromage",
+    "attribute_name": "sous_type",
+    "policy": "HARD_MATCH",
+    "different_value_policy": "HARD_MATCH",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": false,
+    "price_group_allowed": false,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.cremerie.fromage",
+    "attribute_name": "usage",
+    "policy": "HARD_MATCH",
+    "different_value_policy": "HARD_MATCH",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": false,
+    "price_group_allowed": false,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.cremerie.fromage",
+    "attribute_name": "variete_fromage",
+    "policy": "HARD_MATCH",
+    "different_value_policy": "HARD_MATCH",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": false,
+    "price_group_allowed": false,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.epicerie_salee.conserves_poisson",
+    "attribute_name": "sous_type",
+    "policy": "REVIEW_REQUIRED",
+    "different_value_policy": "REVIEW_REQUIRED",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": false,
+    "price_group_allowed": false,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.epicerie_salee.fruits_secs",
+    "attribute_name": "variant_signature",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": false,
+    "price_group_allowed": false,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.epicerie_salee.pates_riz_couscous",
+    "attribute_name": "base_produit",
+    "policy": "HARD_MATCH",
+    "different_value_policy": "HARD_MATCH",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": true,
+    "price_group_allowed": false,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.epicerie_salee.pates_riz_couscous",
+    "attribute_name": "calibre",
+    "policy": "PRICE_IMPACT",
+    "different_value_policy": "PRICE_IMPACT",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.epicerie_salee.pates_riz_couscous",
+    "attribute_name": "composition",
+    "policy": "PRICE_IMPACT",
+    "different_value_policy": "PRICE_IMPACT",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": false,
+    "price_group_allowed": false,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.epicerie_salee.pates_riz_couscous",
+    "attribute_name": "granulometrie",
+    "policy": "PRICE_IMPACT",
+    "different_value_policy": "PRICE_IMPACT",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.epicerie_salee.pates_riz_couscous",
+    "attribute_name": "sous_type",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.epicerie_salee.pates_riz_couscous",
+    "attribute_name": "variant_signature",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.epicerie_salee.pates_riz_couscous",
+    "attribute_name": "variante",
+    "policy": "PRICE_IMPACT",
+    "different_value_policy": "PRICE_IMPACT",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": false,
+    "price_group_allowed": false,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.epicerie_salee.sauces_assaisonnements",
+    "attribute_name": "forme",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.epicerie_salee.snacks_aperitifs",
+    "attribute_name": "sans_gluten",
+    "policy": "PRICE_IMPACT",
+    "different_value_policy": "PRICE_IMPACT",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": false,
+    "price_group_allowed": false,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.epicerie_salee.snacks_aperitifs",
+    "attribute_name": "saveur",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.epicerie_salee.snacks_aperitifs",
+    "attribute_name": "sous_type",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.epicerie_salee.snacks_aperitifs",
+    "attribute_name": "variant_signature",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.epicerie_sucree.biscuits_gateaux",
+    "attribute_name": "saveur",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.epicerie_sucree.biscuits_gateaux",
+    "attribute_name": "sous_type",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.epicerie_sucree.biscuits_gateaux",
+    "attribute_name": "structure",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.epicerie_sucree.biscuits_gateaux",
+    "attribute_name": "type_chocolat",
+    "policy": "HARD_MATCH",
+    "different_value_policy": "HARD_MATCH",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.epicerie_sucree.biscuits_gateaux",
+    "attribute_name": "variant_signature",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.epicerie_sucree.confiserie",
+    "attribute_name": "price_impact_variant",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.epicerie_sucree.confiserie",
+    "attribute_name": "saveur",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.epicerie_sucree.confiserie",
+    "attribute_name": "sous_type",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.epicerie_sucree.confiserie",
+    "attribute_name": "structure",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.epicerie_sucree.confiserie",
+    "attribute_name": "type_chocolat",
+    "policy": "HARD_MATCH",
+    "different_value_policy": "HARD_MATCH",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.epicerie_sucree.confiserie",
+    "attribute_name": "variant_signature",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.epicerie_sucree.desserts_preparation",
+    "attribute_name": "forme",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.epicerie_sucree.desserts_preparation",
+    "attribute_name": "fruit",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.epicerie_sucree.desserts_preparation",
+    "attribute_name": "price_impact_variant",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.epicerie_sucree.desserts_preparation",
+    "attribute_name": "product_kind",
+    "policy": "HARD_MATCH",
+    "different_value_policy": "HARD_MATCH",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": false,
+    "price_group_allowed": false,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.epicerie_sucree.desserts_preparation",
+    "attribute_name": "saveur",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.epicerie_sucree.desserts_preparation",
+    "attribute_name": "sous_type",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.epicerie_sucree.desserts_preparation",
+    "attribute_name": "variant_signature",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.epicerie_sucree.pates_a_tartiner",
+    "attribute_name": "price_impact_variant",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.epicerie_sucree.pates_a_tartiner",
+    "attribute_name": "saveur",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.epicerie_sucree.pates_a_tartiner",
+    "attribute_name": "sous_type",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.epicerie_sucree.pates_a_tartiner",
+    "attribute_name": "variant_signature",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.epicerie_sucree.petit_dejeuner",
+    "attribute_name": "gout",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": false,
+    "price_group_allowed": false,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.epicerie_sucree.petit_dejeuner",
+    "attribute_name": "sans_sel",
+    "policy": "HARD_MATCH",
+    "different_value_policy": "HARD_MATCH",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": false,
+    "price_group_allowed": false,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.surgeles",
+    "attribute_name": "price_impact_variant",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.surgeles",
+    "attribute_name": "saveur",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.surgeles",
+    "attribute_name": "sous_type",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "alimentaire.surgeles",
+    "attribute_name": "variant_signature",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "entretien.maison",
+    "attribute_name": "parfum",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "entretien.maison",
+    "attribute_name": "product_kind",
+    "policy": "HARD_MATCH",
+    "different_value_policy": "HARD_MATCH",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": false,
+    "price_group_allowed": false,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "entretien.maison",
+    "attribute_name": "raw_variant_tokens",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "entretien.maison",
+    "attribute_name": "sous_type",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "entretien.maison",
+    "attribute_name": "variant_signature",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "hygiene_beaute",
+    "attribute_name": "benefice_signature",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": "5.00"
+  },
+  {
+    "canonical_code_pattern": "hygiene_beaute",
+    "attribute_name": "cible",
+    "policy": "HARD_MATCH",
+    "different_value_policy": "HARD_MATCH",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": false,
+    "price_group_allowed": false,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "hygiene_beaute",
+    "attribute_name": "gamme",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": "5.00"
+  },
+  {
+    "canonical_code_pattern": "hygiene_beaute",
+    "attribute_name": "parfum",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": "5.00"
+  },
+  {
+    "canonical_code_pattern": "hygiene_beaute",
+    "attribute_name": "peau_sensible",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": "5.00"
+  },
+  {
+    "canonical_code_pattern": "hygiene_beaute.cheveux",
+    "attribute_name": "benefice_signature",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "hygiene_beaute.cheveux",
+    "attribute_name": "bio",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "hygiene_beaute.cheveux",
+    "attribute_name": "cible",
+    "policy": "HARD_MATCH",
+    "different_value_policy": "HARD_MATCH",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "hygiene_beaute.cheveux",
+    "attribute_name": "composition",
+    "policy": "REVIEW_REQUIRED",
+    "different_value_policy": "REVIEW_REQUIRED",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": false,
+    "price_group_allowed": false,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "hygiene_beaute.cheveux",
+    "attribute_name": "parfum",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "hygiene_beaute.cheveux",
+    "attribute_name": "product_kind",
+    "policy": "HARD_MATCH",
+    "different_value_policy": "HARD_MATCH",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": false,
+    "price_group_allowed": false,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "hygiene_beaute.cheveux",
+    "attribute_name": "raw_variant_tokens",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "hygiene_beaute.cheveux",
+    "attribute_name": "sous_type",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "hygiene_beaute.cheveux",
+    "attribute_name": "variant_signature",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "hygiene_beaute.corps",
+    "attribute_name": "bio",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "hygiene_beaute.corps",
+    "attribute_name": "cible",
+    "policy": "HARD_MATCH",
+    "different_value_policy": "HARD_MATCH",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "hygiene_beaute.corps",
+    "attribute_name": "parfum",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "hygiene_beaute.corps",
+    "attribute_name": "raw_variant_tokens",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "hygiene_beaute.corps",
+    "attribute_name": "saveur",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": "5.00"
+  },
+  {
+    "canonical_code_pattern": "hygiene_beaute.corps",
+    "attribute_name": "sous_type",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "hygiene_beaute.corps",
+    "attribute_name": "variant_signature",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "hygiene_beaute.dentaire",
+    "attribute_name": "sous_type",
+    "policy": "REVIEW_REQUIRED",
+    "different_value_policy": "REVIEW_REQUIRED",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": false,
+    "price_group_allowed": false,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "hygiene_beaute.parfums",
+    "attribute_name": "cible",
+    "policy": "HARD_MATCH",
+    "different_value_policy": "HARD_MATCH",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "hygiene_beaute.parfums",
+    "attribute_name": "parfum",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "hygiene_beaute.parfums",
+    "attribute_name": "product_kind",
+    "policy": "HARD_MATCH",
+    "different_value_policy": "HARD_MATCH",
+    "missing_value_policy": "REVIEW_REQUIRED",
+    "auto_match_allowed": false,
+    "price_group_allowed": false,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "hygiene_beaute.parfums",
+    "attribute_name": "sous_type",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "hygiene_beaute.parfums",
+    "attribute_name": "variant_signature",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "hygiene_beaute.visage",
+    "attribute_name": "parfum",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "hygiene_beaute.visage",
+    "attribute_name": "sous_type",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  },
+  {
+    "canonical_code_pattern": "hygiene_beaute.visage",
+    "attribute_name": "variant_signature",
+    "policy": "PRICE_NEUTRAL",
+    "different_value_policy": "PRICE_NEUTRAL",
+    "missing_value_policy": "PRICE_NEUTRAL",
+    "auto_match_allowed": false,
+    "price_group_allowed": true,
+    "price_gap_threshold_pct": null
+  }
+]

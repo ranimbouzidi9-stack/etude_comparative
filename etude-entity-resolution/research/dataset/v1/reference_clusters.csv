@@ -1,0 +1,185 @@
+referentiel_id,nom_produit,nom_canonique,signature_produit,marque_norm,type_produit,quantite_canonique,unite_canonique,canonical_category_code,source_count,offre_ids,offre_ids_complets
+11915,Champignons emincés 0.275 kg,champignons eminces 0 275 kg,strict:b35271efe1baff87,ayecue,champignon,0.2750,kg,alimentaire.epicerie_salee.plats_cuisines,2,[53475],False
+12796,Thon en morceaux 0.62 kg,thon en morceaux 0 62 kg,strict:eb70131b1558f4d8,elmanar,thon,0.6200,kg,alimentaire.epicerie_salee.conserves_poisson,2,"[42730, 59777]",True
+12797,Thon entier 0.16 kg,thon entier 0 16 kg,strict:360e48e6d9ff10dd,sididaoud,thon,0.1600,kg,alimentaire.epicerie_salee.conserves_poisson,2,"[39998, 59738]",True
+12798,Thon entier 0.4 kg,thon entier 0 4 kg,strict:01f3ff8ddd6c4efa,lebhour,thon,0.4000,kg,alimentaire.epicerie_salee.conserves_poisson,2,"[40211, 59762]",True
+12799,Thon entier 0.4 kg,thon entier 0 4 kg,strict:3a99145e8e4a1476,elbadr,thon,0.4000,kg,alimentaire.epicerie_salee.conserves_poisson,2,"[39939, 59758]",True
+12800,Sardine 0.125 kg,sardine 0 125 kg,strict:7a0e78d510bfee8c,elmanar,huile,0.1250,kg,alimentaire.epicerie_salee.conserves_poisson,2,"[39954, 52437]",True
+12801,Thon entier 0.162 kg,thon entier 0 162 kg,strict:42c51c5c8dd34704,elbadr,thon,0.1620,kg,alimentaire.epicerie_salee.conserves_poisson,2,"[42679, 59741]",True
+12802,Thon entier 0.4 kg,thon entier 0 4 kg,strict:030896947192fe9d,elbadr,thon,0.4000,kg,alimentaire.epicerie_salee.conserves_poisson,2,"[42682, 59768]",True
+12803,Thon entier 0.95 kg,thon entier 0 95 kg,strict:e91933a97d67df0e,sidibousaid,thon,0.9500,kg,alimentaire.epicerie_salee.conserves_poisson,2,"[42684, 59798]",True
+12804,Thon entier 0.16 kg,thon entier 0 16 kg,strict:92e6a9ec35392e45,lebhour,thon,0.1600,kg,alimentaire.epicerie_salee.conserves_poisson,2,"[42687, 59734]",True
+12805,Thon en miettes harissa 0.085 kg,thon en miettes harissa 0 085 kg,strict:52f4624e553be355,elmanar,thon,0.0850,kg,alimentaire.epicerie_salee.conserves_poisson,2,"[42690, 57498]",True
+12806,Thon entier 0.16 kg,thon entier 0 16 kg,strict:e0e8df1f218f2690,elmanar,thon,0.1600,kg,alimentaire.epicerie_salee.conserves_poisson,2,"[42694, 59727]",True
+12807,Thon entier 1 kg,thon entier 1 kg,strict:3f6cc57144dbd846,elmanar,thon,1.0000,kg,alimentaire.epicerie_salee.conserves_poisson,2,"[42695, 59796]",True
+12808,Thon entier 0.7 kg,thon entier 0 7 kg,strict:ba071cef2aa8a1bd,elmanar,thon,0.7000,kg,alimentaire.epicerie_salee.conserves_poisson,2,"[42698, 59782]",True
+12809,Thon entier 0.4 kg,thon entier 0 4 kg,strict:f2bbf7ccc0354e42,elmanar,thon,0.4000,kg,alimentaire.epicerie_salee.conserves_poisson,2,"[42699, 59753]",True
+12810,Thon entier sans sel 0.16 kg,thon entier sans sel 0 16 kg,strict:689a0b7ff3ec68c7,lagoulette,thon,0.1600,kg,alimentaire.epicerie_salee.conserves_poisson,2,"[42700, 59743]",True
+12811,Thon entier 0.4 kg,thon entier 0 4 kg,strict:524be1b43dfeaf09,lebhour,thon,0.4000,kg,alimentaire.epicerie_salee.conserves_poisson,2,"[42708, 59769]",True
+12812,Thon entier 0.4 kg,thon entier 0 4 kg,strict:aecad252fdbc7fd6,lebhour,thon,0.4000,kg,alimentaire.epicerie_salee.conserves_poisson,2,"[42709, 59763]",True
+12813,Thon entier 0.16 kg,thon entier 0 16 kg,strict:459e26761db6aad5,sididaoud,thon,0.1600,kg,alimentaire.epicerie_salee.conserves_poisson,2,"[42710, 59735]",True
+12814,Thon entier 0.4 kg,thon entier 0 4 kg,strict:9f2d6ae769914d7b,sidibousaid,thon,0.4000,kg,alimentaire.epicerie_salee.conserves_poisson,2,"[42711, 59766]",True
+12815,Thon entier 0.16 kg,thon entier 0 16 kg,strict:c59f36e12ea37e5f,lebhour,thon,0.1600,kg,alimentaire.epicerie_salee.conserves_poisson,2,"[42714, 59736]",True
+12816,Thon en morceaux 0.4 kg,thon en morceaux 0 4 kg,strict:c5ee327bbbfdcc07,elmanar,thon,0.4000,kg,alimentaire.epicerie_salee.conserves_poisson,2,"[42721, 59751]",True
+12817,Thon entier 0.4 kg,thon entier 0 4 kg,strict:cad28c1c5cdb34d2,elmanar,thon,0.4000,kg,alimentaire.epicerie_salee.conserves_poisson,2,"[42728, 59755]",True
+12818,Thon en morceaux 0.14 kg,thon en morceaux 0 14 kg,strict:c7c5b5592f554203,elmanar,thon,0.1400,kg,alimentaire.epicerie_salee.conserves_poisson,2,"[42740, 59721]",True
+12819,Sardine piment 0.125 kg,sardine piment 0 125 kg,strict:4663cf6ff4980eb3,elmanar,cayenne,0.1250,kg,alimentaire.epicerie_salee.conserves_poisson,2,"[39955, 52440]",True
+12820,Thon entier 2.05 kg,thon entier 2 05 kg,strict:d4d25454bb4d89bd,elmanar,thon,2.0500,kg,alimentaire.epicerie_salee.conserves_poisson,2,"[42693, 59802]",True
+12821,Filets de thon 0.3 kg,filets de thon 0 3 kg,strict:48a351ebb09cee0c,elmanar,thon,0.3000,kg,alimentaire.epicerie_salee.conserves_poisson,2,"[42741, 50472]",True
+12822,Thon entier 0.62 kg,thon entier 0 62 kg,strict:60d4ff9a31ca0f5d,sidibousaid,thon,0.6200,kg,alimentaire.epicerie_salee.conserves_poisson,2,"[42732, 59790]",True
+12823,Thon entier 1 kg,thon entier 1 kg,strict:782ef4b3aaa59a0d,elbadr,thon,1.0000,kg,alimentaire.epicerie_salee.conserves_poisson,2,"[42681, 59797]",True
+12824,Thon entier 0.16 kg,thon entier 0 16 kg,strict:82814c2db0058541,elmanar,thon,0.1600,kg,alimentaire.epicerie_salee.conserves_poisson,2,"[42691, 59730]",True
+12825,Thon entier 1 kg,thon entier 1 kg,strict:79f6dc09d2a61746,elmanar,thon,1.0000,kg,alimentaire.epicerie_salee.conserves_poisson,2,"[42729, 59800]",True
+12826,Thon entier 0.62 kg,thon entier 0 62 kg,strict:9604964ceb70e192,elbadr,thon,0.6200,kg,alimentaire.epicerie_salee.conserves_poisson,2,"[42680, 59786]",True
+12827,Thon entier 0.4 kg,thon entier 0 4 kg,strict:06d8ff5a8f46c7d1,lagoulette,thon,0.4000,kg,alimentaire.epicerie_salee.conserves_poisson,2,"[39942, 59772]",True
+12828,Thon en miettes harissa 0.162 kg,thon en miettes harissa 0 162 kg,strict:32e6f36deac83a7b,elmanar,thon,0.1620,kg,alimentaire.epicerie_salee.conserves_poisson,2,"[39952, 57501]",True
+12829,Sardine citron 0.125 kg,sardine citron 0 125 kg,strict:9706e8680a4b2c02,elmanar,citron,0.1250,kg,alimentaire.epicerie_salee.conserves_poisson,2,"[39956, 52441]",True
+12830,Sardine harissa 0.125 kg,sardine harissa 0 125 kg,strict:500a6e1cf53b9ba4,elmanar,harissa,0.1250,kg,alimentaire.epicerie_salee.conserves_poisson,2,"[39958, 52442]",True
+12831,Thon entier 0.7 kg,thon entier 0 7 kg,strict:aa17eb07903eaa6f,lagoulette,thon,0.7000,kg,alimentaire.epicerie_salee.conserves_poisson,2,"[39965, 59792]",True
+12832,Thon entier 0.16 kg,thon entier 0 16 kg,strict:88bdcd4c6dc789c2,lagoulette,thon,0.1600,kg,alimentaire.epicerie_salee.conserves_poisson,2,"[39967, 59739]",True
+12833,Thon entier 0.95 kg,thon entier 0 95 kg,strict:754936c813848412,sididaoud,thon,0.9500,kg,alimentaire.epicerie_salee.conserves_poisson,2,"[39979, 59788]",True
+12834,Thon entier 0.16 kg,thon entier 0 16 kg,strict:30fa3016c98e6e0c,lagoulette,thon,0.1600,kg,alimentaire.epicerie_salee.conserves_poisson,2,"[39981, 59725]",True
+12835,Thon entier 0.4 kg,thon entier 0 4 kg,strict:890de227d1cfb86e,lagoulette,thon,0.4000,kg,alimentaire.epicerie_salee.conserves_poisson,2,"[39982, 59756]",True
+12836,Thon entier 0.162 kg,thon entier 0 162 kg,strict:a2d527ffb54891f6,elbadr,thon,0.1620,kg,alimentaire.epicerie_salee.conserves_poisson,2,"[39983, 59731]",True
+12837,Thon entier 0.7 kg,thon entier 0 7 kg,strict:1326fb3dcf2c2e34,lagoulette,thon,0.7000,kg,alimentaire.epicerie_salee.conserves_poisson,2,"[39984, 59780]",True
+12838,Thon entier 0.62 kg,thon entier 0 62 kg,strict:1352a15944cdc4d8,elbadr,thon,0.6200,kg,alimentaire.epicerie_salee.conserves_poisson,2,"[39985, 59781]",True
+12839,Thon entier 1 kg,thon entier 1 kg,strict:00f0653fe90a3b36,elbadr,thon,1.0000,kg,alimentaire.epicerie_salee.conserves_poisson,2,"[39987, 59793]",True
+12840,Thon entier 0.4 kg,thon entier 0 4 kg,strict:75f21bfdbabead1a,sidibousaid,thon,0.4000,kg,alimentaire.epicerie_salee.conserves_poisson,2,"[39988, 59754]",True
+12841,Lot: Thon entier 0.48 kg,lot thon entier 0 48 kg,strict:bd0ed0840e3a3722,lebhour,thon,0.4800,kg,alimentaire.epicerie_salee.conserves_poisson,2,"[40241, 59775]",True
+12853,Huile de colza 1.8 L,huile de colza 1 8 l,strict:88aa49cc0540c50f,safi,huile,1.8000,L,alimentaire.epicerie_salee.huiles,2,"[43362, 65522]",True
+12854,Huile de maïs 5 L,huile de mais 5 l,strict:94764d15e86e155c,olitta,huile,5.0000,L,alimentaire.epicerie_salee.huiles,2,"[43450, 65549]",True
+12855,Huile de colza 5 L,huile de colza 5 l,strict:bbfc20609d695dd9,safi,huile,5.0000,L,alimentaire.epicerie_salee.huiles,2,"[43388, 65546]",True
+12856,Huile végétale 5 L,huile vegetale 5 l,strict:125cf3d2ed57decf,jadida,huile,5.0000,L,alimentaire.epicerie_salee.huiles,2,"[43375, 65537]",True
+12857,Huile de tournesol 5 L,huile de tournesol 5 l,strict:f2764fabd5cbefb5,safi,huile,5.0000,L,alimentaire.epicerie_salee.huiles,2,"[43386, 65543]",True
+12858,Huile de tournesol 1.8 L,huile de tournesol 1 8 l,strict:d12b043f2ea26a82,safi,huile,1.8000,L,alimentaire.epicerie_salee.huiles,2,"[43428, 65521]",True
+12860,Huile de maïs 1 L,huile de mais 1 l,strict:aea1b65e1a4056ed,olina,huile,1.0000,L,alimentaire.epicerie_salee.huiles,2,"[43367, 65513]",True
+12861,Huile de maïs 5 L,huile de mais 5 l,strict:a56364228c60b673,safi,huile,5.0000,L,alimentaire.epicerie_salee.huiles,2,"[43343, 65548]",True
+12862,Huile de maïs 5 L,huile de mais 5 l,strict:2cc0eefb80b96cd0,cristal,huile,5.0000,L,alimentaire.epicerie_salee.huiles,2,"[43347, 65550]",True
+12863,Huile de maïs 5 L,huile de mais 5 l,strict:0f6a46e0602ad087,olina,huile,5.0000,L,alimentaire.epicerie_salee.huiles,2,"[43379, 65552]",True
+12864,Huile de maïs 1.8 L,huile de mais 1 8 l,strict:465364482968aecf,safi,huile,1.8000,L,alimentaire.epicerie_salee.huiles,2,"[43401, 65523]",True
+12865,Huile de maïs 0.9 L,huile de mais 0 9 l,strict:70b25ca646becafb,safi,huile,0.9000,L,alimentaire.epicerie_salee.huiles,2,"[43430, 65510]",True
+12866,Huile de maïs 3.8 L,huile de mais 3 8 l,strict:8bd80248c4db87ed,safi,huile,3.8000,L,alimentaire.epicerie_salee.huiles,2,"[43438, 65532]",True
+12867,Huile d'olive extra vierge 5 L,huile d olive extra vierge 5 l,strict:5a3de000f4cacae5,chaal,huile,5.0000,L,alimentaire.epicerie_salee.huiles,2,"[43356, 67693]",True
+12868,Huile d'olive extra vierge bio 1 L,huile d olive extra vierge bio 1 l,strict:3b2b27b13fa182a4,lahneya,huile,1.0000,L,alimentaire.epicerie_salee.huiles,2,"[43431, 67679]",True
+12869,Huile d'olive extra vierge 0.25 L,huile d olive extra vierge 0 25 l,strict:cfe1c62c18dc2d3d,ruspina,huile,0.2500,L,alimentaire.epicerie_salee.huiles,2,"[43346, 67659]",True
+12870,Huile olive extra vierge spray 0.2 L,huile olive extra vierge spray 0 2 l,strict:8e70695e98069242,aljazira,huile,0.2000,L,alimentaire.epicerie_salee.huiles,2,"[43354, 53478]",True
+12871,Huile d'olive extra vierge basilic spray 0.2 L,huile d olive extra vierge basilic spray 0 2 l,strict:bdd96cc741bdee6e,aljazira,huile,0.2000,L,alimentaire.epicerie_salee.huiles,2,"[43404, 53479]",True
+12872,Huile d'olive extra vierge romarin spray 0.2 L,huile d olive extra vierge romarin spray 0 2 l,strict:b2c9605ab5bf909b,aljazira,huile,0.2000,L,alimentaire.epicerie_salee.huiles,2,"[43410, 53482]",True
+12873,Huile d'olive pomace 3 L,huile d olive pomace 3 l,strict:4f11fae2e588b3ff,chaal,huile,3.0000,L,alimentaire.epicerie_salee.huiles,2,"[43393, 67688]",True
+12874,Huile d'olive extra vierge 0.4 kg,huile d olive extra vierge 0 4 kg,strict:c3fc326b8923be12,aljazira,huile,0.4000,kg,alimentaire.epicerie_salee.huiles,2,"[43349, 67661]",True
+12875,Huile d'olive extra vierge 0.75 L,huile d olive extra vierge 0 75 l,strict:165fac9ccb03a40e,chaal,huile,0.7500,L,alimentaire.epicerie_salee.huiles,2,"[43357, 67678]",True
+12876,Huile d'olive extra vierge 0.175 L,huile d olive extra vierge 0 175 l,strict:ececc847403c5f06,aljazira,huile,0.1750,L,alimentaire.epicerie_salee.huiles,2,"[43369, 67656]",True
+12877,Huile d'olive extra vierge piment spray 0.2 L,huile d olive extra vierge piment spray 0 2 l,strict:6b3892b4e7ed3fe7,aljazira,huile,0.2000,L,alimentaire.epicerie_salee.huiles,2,"[43383, 53477]",True
+12878,Huile d'olive extra vierge 1 L,huile d olive extra vierge 1 l,strict:030adece45dde528,aljazira,huile,1.0000,L,alimentaire.epicerie_salee.huiles,2,"[43384, 67666]",True
+12879,Huile d'olive extra vierge herbes herbeses spray 0.2 L,huile d olive extra vierge herbes herbeses spray 0 2 l,strict:bbba49e6ac9f378f,aljazira,huile,0.2000,L,alimentaire.epicerie_salee.huiles,2,"[43385, 53483]",True
+12880,Huile d'olive extra vierge 1 L,huile d olive extra vierge 1 l,strict:e6243e76689165dd,chaal,huile,1.0000,L,alimentaire.epicerie_salee.huiles,2,"[43394, 67684]",True
+12881,Huile d'olive pomace 1 L,huile d olive pomace 1 l,strict:836e038f207ae9d1,chaal,huile,1.0000,L,alimentaire.epicerie_salee.huiles,2,"[43396, 67672]",True
+12882,Huile d'olive extra vierge 0.25 L,huile d olive extra vierge 0 25 l,strict:57816493ff925953,chaal,huile,0.2500,L,alimentaire.epicerie_salee.huiles,2,"[43397, 67658]",True
+12883,Huile d'olive extra vierge 0.5 L,huile d olive extra vierge 0 5 l,strict:3edbd39a7a8a9414,chaal,huile,0.5000,L,alimentaire.epicerie_salee.huiles,2,"[43402, 67669]",True
+12884,Huile d'olive extra vierge 0.5 L,huile d olive extra vierge 0 5 l,strict:54b3ef56ce8f0783,aljazira,huile,0.5000,L,alimentaire.epicerie_salee.huiles,2,"[43403, 67665]",True
+12885,Huile d'olive extra vierge 0.75 L,huile d olive extra vierge 0 75 l,strict:08465039503100dd,triodor,huile,0.7500,L,alimentaire.epicerie_salee.huiles,2,"[43446, 67671]",True
+12886,Huile d'olive extra vierge 3 L,huile d olive extra vierge 3 l,strict:f34fe605e284bad8,triodor,huile,3.0000,L,alimentaire.epicerie_salee.huiles,2,"[43447, 67689]",True
+12887,Huile d'olive extra vierge 1 L,huile d olive extra vierge 1 l,strict:de2089696f37aabb,triodor,huile,1.0000,L,alimentaire.epicerie_salee.huiles,2,"[43448, 67675]",True
+12888,Huile d'olive extra vierge 5 L,huile d olive extra vierge 5 l,strict:8f39ce243440f1c3,triodor,huile,5.0000,L,alimentaire.epicerie_salee.huiles,2,"[43449, 67692]",True
+12889,Huile d'olive extra vierge citron spray 0.2 L,huile d olive extra vierge citron spray 0 2 l,strict:ecefbf1aad1219ea,aljazira,huile,0.2000,L,alimentaire.epicerie_salee.huiles,2,"[43361, 53480]",True
+12890,Huile végétale 5 L,huile vegetale 5 l,strict:45c656281b04fa99,olina,huile,5.0000,L,alimentaire.epicerie_salee.huiles,2,"[43339, 65539]",True
+12891,Huile de friture 5 L,huile de friture 5 l,strict:777eaed9e391ea1b,fritss,huile,5.0000,L,alimentaire.epicerie_salee.huiles,2,"[43370, 65534]",True
+12892,Huile de friture 5 L,huile de friture 5 l,strict:cc6a10eb50854c8a,safi,huile,5.0000,L,alimentaire.epicerie_salee.huiles,2,"[43371, 65533]",True
+12893,Huile végétale 5 L,huile vegetale 5 l,strict:e1d912ad5dafc1d9,safi,huile,5.0000,L,alimentaire.epicerie_salee.huiles,2,"[43387, 65536]",True
+12894,Huile de friture 1.8 L,huile de friture 1 8 l,strict:f5cbe379cbf8bf50,safi,huile,1.8000,L,alimentaire.epicerie_salee.huiles,2,"[43406, 65518]",True
+12895,Huile de friture 0.9 L,huile de friture 0 9 l,strict:1ba1d6b68e68a3bb,olina,huile,0.9000,L,alimentaire.epicerie_salee.huiles,2,"[43411, 65504]",True
+12896,Huile végétale 2 L,huile vegetale 2 l,strict:76f90791d8525a6c,cristal,huile,2.0000,L,alimentaire.epicerie_salee.huiles,2,"[43418, 65525]",True
+12897,Huile végétale 3.8 L,huile vegetale 3 8 l,strict:d0ab263e7ffde6fd,safi,huile,3.8000,L,alimentaire.epicerie_salee.huiles,2,"[43419, 65530]",True
+12898,Huile végétale 0.9 L,huile vegetale 0 9 l,strict:e5124ce3f187402f,olina,huile,0.9000,L,alimentaire.epicerie_salee.huiles,2,"[43429, 65506]",True
+12899,Huile végétale 0.9 L,huile vegetale 0 9 l,strict:36904b37b2ea9a70,lesieur,huile,0.9000,L,alimentaire.epicerie_salee.huiles,2,"[43437, 65509]",True
+12900,Huile végétale 5 L,huile vegetale 5 l,strict:f4b27cca9a08a733,aljazira,huile,5.0000,L,alimentaire.epicerie_salee.huiles,2,"[43443, 53491]",True
+12901,Huile de friture 5 L,huile de friture 5 l,strict:822f4c6439fcec11,jadida,huile,5.0000,L,alimentaire.epicerie_salee.huiles,2,"[43451, 65545]",True
+12993,Concombres marinés au vinaigre 0.72 kg,concombres marines au vinaigre 0 72 kg,strict:f3f99fb42904192e,durra,vinaigre,0.7200,kg,alimentaire.epicerie_salee.plats_cuisines,2,[54865],False
+12994,Huile de sésame 0.25 L,huile de sesame 0 25 l,strict:dc9fb06a1a0eb9c8,lotus,huile,0.2500,L,alimentaire.epicerie_salee.huiles,2,"[43413, 64304]",True
+12995,Romarin 0.04 kg,romarin 0 04 kg,strict:6b5f613bd6415514,tanitlejardin,epice,0.0400,kg,alimentaire.epicerie_salee.sauces_assaisonnements,2,"[67187, 72950]",True
+12996,Thym séché 0.04 kg,thym seche 0 04 kg,strict:e34b5758826095a6,tanitlejardin,epice,0.0400,kg,alimentaire.epicerie_salee.sauces_assaisonnements,2,"[67182, 72951]",True
+12997,Cannelle 0.04 kg,cannelle 0 04 kg,strict:69c61ac361793500,tanitlejardin,epice,0.0400,kg,alimentaire.epicerie_salee.sauces_assaisonnements,2,"[67267, 72948]",True
+12998,Laurier 0.01 kg,laurier 0 01 kg,strict:717dbe328aaecc3e,tanitlejardin,epice,0.0100,kg,alimentaire.epicerie_salee.sauces_assaisonnements,2,"[67184, 72949]",True
+12999,Vinaigre blanc colore 1 L,vinaigre blanc colore 1 l,strict:cce7f474b4f4dac6,eden,vinaigre,1.0000,L,alimentaire.epicerie_salee.sauces_assaisonnements,2,"[43656, 57250]",True
+13000,Vinaigre naturel ail 0.5 L,vinaigre naturel ail 0 5 l,strict:77bc5049bf28c81b,eden,vinaigre,0.5000,L,alimentaire.epicerie_salee.sauces_assaisonnements,2,"[43650, 57236]",True
+13001,Sauce salade balsamic 0.25 L,sauce salade balsamic 0 25 l,strict:3b74bcf8fa96c6e7,kuhne,balsamique,0.2500,L,alimentaire.epicerie_salee.sauces_assaisonnements,2,"[43726, 64300]",True
+13002,Vinaigre balsamique 0.25 L,vinaigre balsamique 0 25 l,strict:5cf1d40caba70e48,varvello,vinaigre,0.2500,L,alimentaire.epicerie_salee.sauces_assaisonnements,2,"[43805, 57261]",True
+13003,Vinaigre naturel citron 0.5 L,vinaigre naturel citron 0 5 l,strict:d84fd6f478bc1524,eden,vinaigre,0.5000,L,alimentaire.epicerie_salee.sauces_assaisonnements,2,"[43645, 57234]",True
+13004,Vinaigre naturel 0.5 L,vinaigre naturel 0 5 l,strict:22e6369aee7a4f20,eden,vinaigre,0.5000,L,alimentaire.epicerie_salee.sauces_assaisonnements,2,"[43648, 57232]",True
+13005,Vinaigre naturel 0.5 L,vinaigre naturel 0 5 l,strict:05973e7dcc51a0d9,eden,vinaigre,0.5000,L,alimentaire.epicerie_salee.sauces_assaisonnements,2,"[43649, 57233]",True
+13006,Vinaigre blanc pour conserves 1 L,vinaigre blanc pour conserves 1 l,strict:5b0fc6b4eb03101b,eden,vinaigre,1.0000,L,alimentaire.epicerie_salee.sauces_assaisonnements,2,"[43655, 57249]",True
+13007,Vinaigre blanc 1 L,vinaigre blanc 1 l,strict:9ced8bcaa4e8039b,aljazira,vinaigre,1.0000,L,alimentaire.epicerie_salee.sauces_assaisonnements,2,"[43658, 57254]",True
+13008,Sauce salade italienne herbes herbeses 0.25 L,sauce salade italienne herbes herbeses 0 25 l,strict:b01ce0e3148fd1dc,remia,sauce,0.2500,L,alimentaire.epicerie_salee.sauces_assaisonnements,2,"[43675, 64266]",True
+13009,Sauce salade 1000 island,sauce salade 1000 island,strict:82c21de3efeea418,remia,sauce,0.2500,L,alimentaire.epicerie_salee.sauces_assaisonnements,2,"[43679, 64260]",True
+13010,Vinaigre balsamique 0.2 L,vinaigre balsamique 0 2 l,strict:8700558363e1a59a,aljazira,vinaigre,0.2000,L,alimentaire.epicerie_salee.sauces_assaisonnements,2,"[43722, 57268]",True
+13011,Vinaigre balsamique 0.25 L,vinaigre balsamique 0 25 l,strict:ee4adf325f6c8cfa,kuhne,vinaigre,0.2500,L,alimentaire.epicerie_salee.sauces_assaisonnements,2,"[43723, 57270]",True
+13012,Vinaigre balsamique 0.5 L,vinaigre balsamique 0 5 l,strict:8f2369b239a73f42,aljazira,vinaigre,0.5000,L,alimentaire.epicerie_salee.sauces_assaisonnements,2,"[43724, 57269]",True
+13013,Vinaigre balsamique 0.5 L,vinaigre balsamique 0 5 l,strict:e3558e1d2ebb6489,varvello,vinaigre,0.5000,L,alimentaire.epicerie_salee.sauces_assaisonnements,2,"[43806, 57267]",True
+13014,Crème balsamique 0.25 L,creme balsamique 0 25 l,strict:6d2dacfbb549dd52,varvello,vinaigre,0.2500,L,alimentaire.epicerie_salee.sauces_assaisonnements,2,"[43807, 64294]",True
+13015,Sauce salade miel 0.45 L,sauce salade miel 0 45 l,strict:f85ca952a597b3b6,remia,moutarde,0.4500,L,alimentaire.epicerie_salee.sauces_assaisonnements,2,"[43845, 64285]",True
+13016,Vinaigre blanc pomme 1 L,vinaigre blanc pomme 1 l,strict:45d14370fa24dfd2,aljazira,vinaigre,1.0000,L,alimentaire.epicerie_salee.sauces_assaisonnements,2,"[43849, 57259]",True
+13017,Vinaigre blanc pomme 0.5 L,vinaigre blanc pomme 0 5 l,strict:5168208d586eb5ca,aljazira,vinaigre,0.5000,L,alimentaire.epicerie_salee.sauces_assaisonnements,2,"[43866, 57239]",True
+13018,Vinaigre blanc citron 0.5 L,vinaigre blanc citron 0 5 l,strict:079286639e383599,aljazira,vinaigre,0.5000,L,alimentaire.epicerie_salee.sauces_assaisonnements,2,"[43867, 57240]",True
+13019,Sauce barbecue 0.25 L,sauce barbecue 0 25 l,strict:2a1722e20feccc6d,remia,sauce,0.2500,L,alimentaire.epicerie_salee.sauces_assaisonnements,2,"[43677, 64263]",True
+13020,Ketchup 0.27 L,ketchup 0 27 l,strict:58999da56869e87e,bonna,epice,0.2700,L,alimentaire.epicerie_salee.sauces_assaisonnements,2,"[43716, 56812]",True
+13021,Sauce chili 0.25 L,sauce chili 0 25 l,strict:fbd808b84f41cf02,remia,sauce,0.2500,L,alimentaire.epicerie_salee.sauces_assaisonnements,2,"[43678, 64265]",True
+13022,Sauce méxicaine 0.25 L,sauce mexicaine 0 25 l,strict:96dfadbc73d699fc,remia,sauce,0.2500,L,alimentaire.epicerie_salee.sauces_assaisonnements,2,"[43682, 64264]",True
+13023,Sauce pizza 1.2 kg,sauce pizza 1 2 kg,strict:06538605f0d82b30,lepetitparis,sauce,1.2000,kg,alimentaire.epicerie_salee.sauces_assaisonnements,2,"[43799, 69199]",True
+13024,Sauce pizza 0.4 kg,sauce pizza 0 4 kg,strict:c11f01dbc9c691a4,jouda,sauce,0.4000,kg,alimentaire.epicerie_salee.sauces_assaisonnements,2,"[43814, 69189]",True
+13025,Sauce garlic 0.25 L,sauce garlic 0 25 l,strict:8fcb3799805eff68,remia,sauce,0.2500,L,alimentaire.epicerie_salee.sauces_assaisonnements,2,"[43681, 64262]",True
+13026,Sauce tomate Arrabbiata 0.4 kg,sauce tomate arrabbiata 0 4 kg,strict:ea3cb7b461caf59e,barilla,sauce,0.4000,kg,alimentaire.epicerie_salee.sauces_assaisonnements,2,"[43690, 69206]",True
+13027,Sauce tomate Napolitana 0.4 kg,sauce tomate napolitana 0 4 kg,strict:bdcb136c94344c2e,barilla,sauce,0.4000,kg,alimentaire.epicerie_salee.sauces_assaisonnements,2,"[43691, 69205]",True
+13028,Sauce Pizza 0.4 kg,sauce pizza 0 4 kg,strict:64bbac6b42948a18,safir,sauce,0.4000,kg,alimentaire.epicerie_salee.sauces_assaisonnements,2,"[43728, 69190]",True
+13029,Sauce pizza 0.4 kg,sauce pizza 0 4 kg,strict:70e88c8722948fe8,sticap,sauce,0.4000,kg,alimentaire.epicerie_salee.sauces_assaisonnements,2,"[43758, 69188]",True
+13030,Sauce tartare 0.25 L,sauce tartare 0 25 l,strict:fbd7247b02f1164b,kuhne,sauce,0.2500,L,alimentaire.epicerie_salee.sauces_assaisonnements,2,"[43784, 64298]",True
+13031,Sauce barbecue 0.3 kg,sauce barbecue 0 3 kg,strict:a348fc1e5587410f,furketta,sauce,0.3000,kg,alimentaire.epicerie_salee.sauces_assaisonnements,2,"[43817, 64243]",True
+13032,Mayonnaise 0.5 L,mayonnaise 0 5 l,strict:f92d0f47c4fed251,remia,mayonnaise,0.5000,L,alimentaire.epicerie_salee.sauces_assaisonnements,2,"[43687, 63882]",True
+13033,Mayonnaise 0.35 L,mayonnaise 0 35 l,strict:ad7fb92c23f82473,remia,mayonnaise,0.3500,L,alimentaire.epicerie_salee.sauces_assaisonnements,2,"[43819, 63880]",True
+13034,Mayonnaise 0.25 L,mayonnaise 0 25 l,strict:8f0bd812be4b4fc1,remia,mayonnaise,0.2500,L,alimentaire.epicerie_salee.sauces_assaisonnements,2,"[43664, 63867]",True
+13035,Mayonnaise 0.27 L,mayonnaise 0 27 l,strict:1f79c4ce61095ac7,bonna,mayonnaise,0.2700,L,alimentaire.epicerie_salee.sauces_assaisonnements,2,"[43715, 53472]",True
+13036,Mayonnaise 0.45 L,mayonnaise 0 45 l,strict:8f7076dbae8ac908,jadida,mayonnaise,0.4500,L,alimentaire.epicerie_salee.sauces_assaisonnements,2,"[43752, 63871]",True
+13037,Mayonnaise ail 0.26 L,mayonnaise ail 0 26 l,strict:3fa352899eff1b4e,bonna,mayonnaise,0.2600,L,alimentaire.epicerie_salee.sauces_assaisonnements,2,"[43861, 63860]",True
+13038,Moutarde de dijon 0.2 kg,moutarde de dijon 0 2 kg,strict:a80b8f7b83aebcc5,dijona,moutarde,0.2000,kg,alimentaire.epicerie_salee.sauces_assaisonnements,2,"[43736, 51446]",True
+13039,Moutarde de dijon 0.85 kg,moutarde de dijon 0 85 kg,strict:dce30f67b3b394db,dijona,moutarde,0.8500,kg,alimentaire.epicerie_salee.sauces_assaisonnements,2,"[43735, 51456]",True
+13040,Sauce à l'ail 0.23 L,sauce a l ail 0 23 l,strict:3ce94d1de0030093,jadida,sauce,0.2300,L,alimentaire.epicerie_salee.plats_cuisines,2,[64231],False
+13396,Shampooing 0.25 L,shampooing 0 25 l,strict:eb10467d14d4d996,gliss,shampooing,0.2500,L,hygiene_beaute.cheveux,2,[66884],False
+13518,Dentifrice 0.075 L,dentifrice 0 075 l,strict:e0939bbc0d764298,signal,dentifrice,0.0750,L,hygiene_beaute.dentaire,2,"[43577, 59919]",True
+13519,Bain de bouche 0.25 L,bain de bouche 0 25 l,strict:19c8c781dd924e79,listerine,bain,0.2500,L,hygiene_beaute.dentaire,2,"[69069, 73832]",True
+13520,Bain de bouche 0.5 L,bain de bouche 0 5 l,strict:46890fe903457a93,listerine,bain,0.5000,L,hygiene_beaute.dentaire,2,"[69081, 73837]",True
+13521,Bain de bouche blancheur 0.25 L,bain de bouche blancheur 0 25 l,strict:98e7b1257f41bbe5,listerine,bain,0.2500,L,hygiene_beaute.dentaire,2,"[69070, 73830]",True
+13522,Bain de bouche 0.5 L,bain de bouche 0 5 l,strict:cd3594605434c3f1,listerine,anti,0.5000,L,hygiene_beaute.dentaire,2,"[69076, 73843]",True
+13523,Bain de bouche 0.5 L,bain de bouche 0 5 l,strict:9f46f4ea37376bad,colgate,bain,0.5000,L,hygiene_beaute.dentaire,2,"[69087, 73820]",True
+13524,Bain de bouche 0.25 L,bain de bouche 0 25 l,strict:1149ed74c562b3d3,listerine,bain,0.2500,L,hygiene_beaute.dentaire,2,"[69071, 73833]",True
+13525,Dentifrice lasting 0.075 L,dentifrice lasting 0 075 l,strict:ff37479721a050c7,colgate,dentifrice,0.0750,L,hygiene_beaute.dentaire,2,"[43507, 59916]",True
+13526,Dentifrice 0.075 L,dentifrice 0 075 l,strict:b59495d5187b90d3,colgate,dentifrice,0.0750,L,hygiene_beaute.dentaire,2,"[43499, 59901]",True
+13527,Dentifrice 0.1 L,dentifrice 0 1 l,strict:8cce04a6565530b7,crest,dentifrice,0.1000,L,hygiene_beaute.dentaire,2,"[43517, 59864]",True
+13528,Dentifrice 0.075 L,dentifrice 0 075 l,strict:07226ab339813300,colgate,dentifrice,0.0750,L,hygiene_beaute.dentaire,2,"[43602, 59826]",True
+13529,Dentifrice 0.075 L,dentifrice 0 075 l,strict:57bc6fdc0504330e,colgate,dentifrice,0.0750,L,hygiene_beaute.dentaire,2,"[43529, 59830]",True
+13530,Dentifrice blancheur 0.05 L,dentifrice blancheur 0 05 l,strict:0d9e31205e1ea5f5,signal,dentifrice,0.0500,L,hygiene_beaute.dentaire,2,"[43531, 59837]",True
+13531,Dentifrice blancheur 0.1 L,dentifrice blancheur 0 1 l,strict:e0017e154cf3363d,signal,dentifrice,0.1000,L,hygiene_beaute.dentaire,2,"[43532, 59891]",True
+13532,Dentifrice 0.1 L,dentifrice 0 1 l,strict:cd38a75c3f11a1c9,crest,dentifrice,0.1000,L,hygiene_beaute.dentaire,2,"[43542, 59868]",True
+13533,Dentifrice gold 0.075 L,dentifrice gold 0 075 l,strict:daedd7c97986ee84,signal,dentifrice,0.0750,L,hygiene_beaute.dentaire,2,"[43560, 59914]",True
+13534,Dentifrice miswak herbal 0.075 L,dentifrice miswak herbal 0 075 l,strict:873b81a9a5f1c204,signal,dentifrice,0.0750,L,hygiene_beaute.dentaire,2,"[43561, 59829]",True
+13535,Dentifrice coco blancheur 0.075 L,dentifrice coco blancheur 0 075 l,strict:4055e3715ee4b2b5,signal,dentifrice,0.0750,L,hygiene_beaute.dentaire,2,"[43562, 59893]",True
+13536,Dentifrice blancheur charbon detox 0.075 L,dentifrice blancheur charbon detox 0 075 l,strict:80fae10d078ad47f,signal,dentifrice,0.0750,L,hygiene_beaute.dentaire,2,"[43565, 59894]",True
+13537,Dentifrice 0.075 L,dentifrice 0 075 l,strict:cb8e0a3d686180c6,colgate,dentifrice,0.0750,L,hygiene_beaute.dentaire,2,"[43566, 59867]",True
+13538,Dentifrice blancheur 0.075 L,dentifrice blancheur 0 075 l,strict:bef583b3cdfa00c0,signal,dentifrice,0.0750,L,hygiene_beaute.dentaire,2,"[43568, 59862]",True
+13539,DENTIFRICE SIGNAL WHITE NOW SENSITIVE 75 ML,dentifrice signal white now sensitive 75 ml,strict:c8abbf5d8befaaf4,signal,dentifrice,0.0750,L,hygiene_beaute.dentaire,2,"[43590, 59920]",True
+13540,Dentifrice 0.1 L,dentifrice 0 1 l,strict:40c506fac4d61f14,signal,dentifrice,0.1000,L,hygiene_beaute.dentaire,2,"[43594, 59878]",True
+13541,Dentifrice green 0.1 L,dentifrice green 0 1 l,strict:21ec1f382785fb03,signal,dentifrice,0.1000,L,hygiene_beaute.dentaire,2,"[43604, 59879]",True
+13542,Dentifrice extra 0.05 L,dentifrice extra 0 05 l,strict:9b2df927e246fa25,sensodyne,dentifrice,0.0500,L,hygiene_beaute.dentaire,2,"[43616, 59909]",True
+13543,Dentifrice deep clean 0.05 L,dentifrice deep clean 0 05 l,strict:aec72ed8f9e0b17d,sensodyne,dentifrice,0.0500,L,hygiene_beaute.dentaire,2,"[43617, 59908]",True
+13544,Dentifrice pour enfant 0.05 L,dentifrice pour enfant 0 05 l,strict:c1770f01190e33a4,colgate,dentifrice,0.0500,L,hygiene_beaute.dentaire,2,"[43625, 59870]",True
+13545,Dentifrice pour enfant 0.05 L,dentifrice pour enfant 0 05 l,strict:110d54d21bcbc11e,colgate,dentifrice,0.0500,L,hygiene_beaute.dentaire,2,"[43626, 59869]",True
+13546,Dentifrice deep clean 0.1 L,dentifrice deep clean 0 1 l,strict:f9520335e04859a0,sensodyne,dentifrice,0.1000,L,hygiene_beaute.dentaire,2,"[43632, 59921]",True
+13547,Dentifrice 0.075 L,dentifrice 0 075 l,strict:69a9d444fe6ddfc3,signal,dentifrice,0.0750,L,hygiene_beaute.dentaire,2,"[43543, 59907]",True
+13548,Dentifrice 0.1 L,dentifrice 0 1 l,strict:cf6b257c5d8c8321,sensodyne,dentifrice,0.1000,L,hygiene_beaute.dentaire,2,"[43618, 59924]",True
+13549,Dentifrice herbal 0.075 L,dentifrice herbal 0 075 l,strict:7bc6848d1787951d,colgate,dentifrice,0.0750,L,hygiene_beaute.dentaire,2,"[43524, 59824]",True
+13550,Dentifrice bambou charbon 0.075 L,dentifrice bambou charbon 0 075 l,strict:9c48fd977dbe898f,colgate,dentifrice,0.0750,L,hygiene_beaute.dentaire,2,"[43571, 59884]",True
+13551,Dentifrice extra 0.1 L,dentifrice extra 0 1 l,strict:e63fa6a841160b43,sensodyne,dentifrice,0.1000,L,hygiene_beaute.dentaire,2,"[43620, 59922]",True
+13552,Dentifrice 0.05 L,dentifrice 0 05 l,strict:e7c053af558c969b,colgate,dentifrice,0.0500,L,hygiene_beaute.dentaire,2,"[43622, 59808]",True
+13553,Dentifrice 0.05 L,dentifrice 0 05 l,strict:e997fd6042e2be96,sensodyne,dentifrice,0.0500,L,hygiene_beaute.dentaire,2,"[43615, 59911]",True
+13554,Dentifrice integral 8 rose,dentifrice integral 8 rose,strict:065c2b719de958a2,signal,dentifrice,0.0750,L,hygiene_beaute.dentaire,2,"[43579, 59892]",True
+13555,Dentifrice oxygen 0.05 L,dentifrice oxygen 0 05 l,strict:ac2e35f6c396b39a,colgate,dentifrice,0.0500,L,hygiene_beaute.dentaire,2,"[43502, 59915]",True
+13556,Dentifrice extra 0.075 L,dentifrice extra 0 075 l,strict:3a1e69e465f28944,colgate,dentifrice,0.0750,L,hygiene_beaute.dentaire,2,"[43593, 59831]",True
+13557,Dentifrice menthe menthol 0.075 L,dentifrice menthe menthol 0 075 l,strict:72c6b6c7748b837d,closeup,dentifrice,0.0750,L,hygiene_beaute.dentaire,2,"[43598, 59814]",True

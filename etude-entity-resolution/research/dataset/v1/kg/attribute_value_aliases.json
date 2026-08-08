@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "canonical_attribute_id": 1,
+    "alias_value": "fraises",
+    "canonical_value": "fraise",
+    "scope_category_code": "alimentaire.cremerie",
+    "priority": 100
+  },
+  {
+    "id": 2,
+    "canonical_attribute_id": 1,
+    "alias_value": "fruit_des_bois",
+    "canonical_value": "fruits_des_bois",
+    "scope_category_code": "alimentaire.cremerie",
+    "priority": 100
+  }
+]

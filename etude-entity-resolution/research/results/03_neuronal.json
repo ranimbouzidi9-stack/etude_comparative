@@ -1,0 +1,1034 @@
+{
+  "pipeline": "03_neuronal",
+  "famille": "plongements sémantiques",
+  "dataset": "v1",
+  "modele": {
+    "encodeur": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "dimension": 384
+  },
+  "point_de_fonctionnement": {
+    "k_voisins": 50,
+    "cosinus_minimal": 0.45,
+    "plancher_reciprocite": 0.75
+  },
+  "balayage_blocking": [
+    {
+      "k voisins": 10,
+      "cosinus minimal": 0.55,
+      "candidates": 10455,
+      "reduction ratio": 0.991841,
+      "pairs completeness": 0.8101
+    },
+    {
+      "k voisins": 25,
+      "cosinus minimal": 0.5,
+      "candidates": 26133,
+      "reduction ratio": 0.979606,
+      "pairs completeness": 0.8659
+    },
+    {
+      "k voisins": 50,
+      "cosinus minimal": 0.45,
+      "candidates": 52400,
+      "reduction ratio": 0.959107,
+      "pairs completeness": 0.9553
+    },
+    {
+      "k voisins": 100,
+      "cosinus minimal": 0.4,
+      "candidates": 104260,
+      "reduction ratio": 0.918636,
+      "pairs completeness": 0.9944
+    },
+    {
+      "k voisins": 200,
+      "cosinus minimal": 0.3,
+      "candidates": 197703,
+      "reduction ratio": 0.845714,
+      "pairs completeness": 0.9944
+    }
+  ],
+  "blocking": {
+    "alimentaire.epicerie_salee.huiles": {
+      "scope": "alimentaire.epicerie_salee.huiles",
+      "paires_possibles": 10260,
+      "paires_candidates": 6120,
+      "reduction_ratio": 0.403509,
+      "vrais_matchs_connus": 50,
+      "vrais_matchs_retenus": 50,
+      "pairs_completeness": 1.0,
+      "paires_annotees_retenues": 93,
+      "paires_annotees_total": 95,
+      "pairs_quality_sur_annotees": 0.5376,
+      "candidates_non_annotees": 6027
+    },
+    "alimentaire.epicerie_salee.conserves_poisson": {
+      "scope": "alimentaire.epicerie_salee.conserves_poisson",
+      "paires_possibles": 15295,
+      "paires_candidates": 7029,
+      "reduction_ratio": 0.540438,
+      "vrais_matchs_connus": 47,
+      "vrais_matchs_retenus": 41,
+      "pairs_completeness": 0.8723,
+      "paires_annotees_retenues": 135,
+      "paires_annotees_total": 188,
+      "pairs_quality_sur_annotees": 0.3037,
+      "candidates_non_annotees": 6894
+    },
+    "alimentaire.epicerie_salee.sauces_assaisonnements": {
+      "scope": "alimentaire.epicerie_salee.sauces_assaisonnements",
+      "paires_possibles": 221130,
+      "paires_candidates": 19832,
+      "reduction_ratio": 0.910315,
+      "vrais_matchs_connus": 45,
+      "vrais_matchs_retenus": 44,
+      "pairs_completeness": 0.9778,
+      "paires_annotees_retenues": 117,
+      "paires_annotees_total": 125,
+      "pairs_quality_sur_annotees": 0.3761,
+      "candidates_non_annotees": 19715
+    },
+    "hygiene_beaute.dentaire": {
+      "scope": "hygiene_beaute.dentaire",
+      "paires_possibles": 88172,
+      "paires_candidates": 16914,
+      "reduction_ratio": 0.80817,
+      "vrais_matchs_connus": 37,
+      "vrais_matchs_retenus": 36,
+      "pairs_completeness": 0.973,
+      "paires_annotees_retenues": 209,
+      "paires_annotees_total": 290,
+      "pairs_quality_sur_annotees": 0.1722,
+      "candidates_non_annotees": 16705
+    },
+    "TOUS": {
+      "scope": "TOUS",
+      "paires_possibles": 1281408,
+      "paires_candidates": 52400,
+      "reduction_ratio": 0.959107,
+      "vrais_matchs_connus": 179,
+      "vrais_matchs_retenus": 171,
+      "pairs_completeness": 0.9553,
+      "paires_annotees_retenues": 554,
+      "paires_annotees_total": 697,
+      "pairs_quality_sur_annotees": 0.3087,
+      "candidates_non_annotees": 51846
+    }
+  },
+  "cecite_quantite": {
+    "paires_meme_contenance": 2201,
+    "paires_contenance_differente": 6813,
+    "cosinus_moyen_meme_contenance": 0.8174,
+    "cosinus_moyen_contenance_differente": 0.8084,
+    "ecart": 0.009
+  },
+  "froid": {
+    "alimentaire.epicerie_salee.huiles": {
+      "scope": "alimentaire.epicerie_salee.huiles",
+      "paires_annotees_evaluees": 95,
+      "automatique": {
+        "precision": 0.9167,
+        "rappel": 0.44,
+        "f1": 0.5946,
+        "tp": 22,
+        "fp": 2,
+        "fn": 28,
+        "tn": 43
+      },
+      "decisif": {
+        "precision": 0.9167,
+        "rappel": 1.0,
+        "f1": 0.9565,
+        "tp": 22,
+        "fp": 2,
+        "fn": 0,
+        "tn": 2
+      },
+      "abstentions_sur_annotees": 69,
+      "taux_abstention": 0.7263,
+      "abstentions_totales": 32385,
+      "matchs_proposes_total": 285,
+      "confusion": {
+        "NOT_SAME_PRODUCT→ABSTAIN": 9,
+        "NOT_SAME_PRODUCT→MATCH": 1,
+        "NOT_SAME_PRODUCT→NON_MATCH": 1,
+        "PRICE_COMPARABLE_GROUP→ABSTAIN": 32,
+        "PRICE_COMPARABLE_GROUP→MATCH": 1,
+        "PRICE_COMPARABLE_GROUP→NON_MATCH": 1,
+        "SAME_PRODUCT→ABSTAIN": 28,
+        "SAME_PRODUCT→MATCH": 22
+      }
+    },
+    "alimentaire.epicerie_salee.conserves_poisson": {
+      "scope": "alimentaire.epicerie_salee.conserves_poisson",
+      "paires_annotees_evaluees": 188,
+      "automatique": {
+        "precision": 0.5,
+        "rappel": 0.0638,
+        "f1": 0.1132,
+        "tp": 3,
+        "fp": 3,
+        "fn": 44,
+        "tn": 138
+      },
+      "decisif": {
+        "precision": 0.5,
+        "rappel": 0.3,
+        "f1": 0.375,
+        "tp": 3,
+        "fp": 3,
+        "fn": 7,
+        "tn": 48
+      },
+      "abstentions_sur_annotees": 127,
+      "taux_abstention": 0.6755,
+      "abstentions_totales": 32385,
+      "matchs_proposes_total": 285,
+      "confusion": {
+        "NOT_SAME_PRODUCT→ABSTAIN": 10,
+        "NOT_SAME_PRODUCT→NON_MATCH": 3,
+        "PRICE_COMPARABLE_GROUP→ABSTAIN": 80,
+        "PRICE_COMPARABLE_GROUP→MATCH": 3,
+        "PRICE_COMPARABLE_GROUP→NON_MATCH": 45,
+        "SAME_PRODUCT→ABSTAIN": 37,
+        "SAME_PRODUCT→MATCH": 3,
+        "SAME_PRODUCT→NON_MATCH": 7
+      }
+    },
+    "alimentaire.epicerie_salee.sauces_assaisonnements": {
+      "scope": "alimentaire.epicerie_salee.sauces_assaisonnements",
+      "paires_annotees_evaluees": 125,
+      "automatique": {
+        "precision": 0.8276,
+        "rappel": 0.5333,
+        "f1": 0.6486,
+        "tp": 24,
+        "fp": 5,
+        "fn": 21,
+        "tn": 75
+      },
+      "decisif": {
+        "precision": 0.8276,
+        "rappel": 0.9231,
+        "f1": 0.8727,
+        "tp": 24,
+        "fp": 5,
+        "fn": 2,
+        "tn": 13
+      },
+      "abstentions_sur_annotees": 81,
+      "taux_abstention": 0.648,
+      "abstentions_totales": 32385,
+      "matchs_proposes_total": 285,
+      "confusion": {
+        "NOT_SAME_PRODUCT→ABSTAIN": 18,
+        "NOT_SAME_PRODUCT→MATCH": 2,
+        "NOT_SAME_PRODUCT→NON_MATCH": 6,
+        "PRICE_COMPARABLE_GROUP→ABSTAIN": 44,
+        "PRICE_COMPARABLE_GROUP→MATCH": 3,
+        "PRICE_COMPARABLE_GROUP→NON_MATCH": 7,
+        "SAME_PRODUCT→ABSTAIN": 19,
+        "SAME_PRODUCT→MATCH": 24,
+        "SAME_PRODUCT→NON_MATCH": 2
+      }
+    },
+    "hygiene_beaute.dentaire": {
+      "scope": "hygiene_beaute.dentaire",
+      "paires_annotees_evaluees": 290,
+      "automatique": {
+        "precision": 0.7391,
+        "rappel": 0.4595,
+        "f1": 0.5667,
+        "tp": 17,
+        "fp": 6,
+        "fn": 20,
+        "tn": 247
+      },
+      "decisif": {
+        "precision": 0.7391,
+        "rappel": 0.8947,
+        "f1": 0.8095,
+        "tp": 17,
+        "fp": 6,
+        "fn": 2,
+        "tn": 98
+      },
+      "abstentions_sur_annotees": 167,
+      "taux_abstention": 0.5759,
+      "abstentions_totales": 32385,
+      "matchs_proposes_total": 285,
+      "confusion": {
+        "NOT_SAME_PRODUCT→ABSTAIN": 86,
+        "NOT_SAME_PRODUCT→MATCH": 2,
+        "NOT_SAME_PRODUCT→NON_MATCH": 79,
+        "PRICE_COMPARABLE_GROUP→ABSTAIN": 63,
+        "PRICE_COMPARABLE_GROUP→MATCH": 4,
+        "PRICE_COMPARABLE_GROUP→NON_MATCH": 19,
+        "SAME_PRODUCT→ABSTAIN": 18,
+        "SAME_PRODUCT→MATCH": 17,
+        "SAME_PRODUCT→NON_MATCH": 2
+      }
+    },
+    "TOUS": {
+      "scope": "TOUS",
+      "paires_annotees_evaluees": 697,
+      "automatique": {
+        "precision": 0.8049,
+        "rappel": 0.3687,
+        "f1": 0.5057,
+        "tp": 66,
+        "fp": 16,
+        "fn": 113,
+        "tn": 502
+      },
+      "decisif": {
+        "precision": 0.8049,
+        "rappel": 0.8571,
+        "f1": 0.8302,
+        "tp": 66,
+        "fp": 16,
+        "fn": 11,
+        "tn": 160
+      },
+      "abstentions_sur_annotees": 444,
+      "taux_abstention": 0.637,
+      "abstentions_totales": 32385,
+      "matchs_proposes_total": 285,
+      "confusion": {
+        "NOT_SAME_PRODUCT→ABSTAIN": 123,
+        "NOT_SAME_PRODUCT→MATCH": 5,
+        "NOT_SAME_PRODUCT→NON_MATCH": 89,
+        "PRICE_COMPARABLE_GROUP→ABSTAIN": 219,
+        "PRICE_COMPARABLE_GROUP→MATCH": 11,
+        "PRICE_COMPARABLE_GROUP→NON_MATCH": 71,
+        "SAME_PRODUCT→ABSTAIN": 102,
+        "SAME_PRODUCT→MATCH": 66,
+        "SAME_PRODUCT→NON_MATCH": 11
+      }
+    }
+  },
+  "erreurs_froid": [
+    {
+      "type": "envoyé en review",
+      "a": 39939,
+      "b": 59758,
+      "nom_a": "Thon entier à l'huile végétale",
+      "nom_b": "Thon entier",
+      "score": 0.70664,
+      "raison": "pas de réciprocité"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 39942,
+      "b": 59772,
+      "nom_a": "Thon à l'huile d'olive",
+      "nom_b": "Thon entier",
+      "score": 0.87183,
+      "raison": "pas de réciprocité"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 39954,
+      "b": 52437,
+      "nom_a": "Sardines à l'huile de tournesol",
+      "nom_b": "Sardine",
+      "score": 0.79484,
+      "raison": "pas de réciprocité"
+    },
+    {
+      "type": "faux match",
+      "a": 39954,
+      "b": 52443,
+      "nom_a": "Sardines à l'huile de tournesol",
+      "nom_b": "Sardine",
+      "verite": "PRICE_COMPARABLE_GROUP",
+      "score": 0.89023
+    },
+    {
+      "type": "envoyé en review",
+      "a": 39955,
+      "b": 52440,
+      "nom_a": "Sardines de méditerranée aux piments de cayenne",
+      "nom_b": "Sardine",
+      "score": 0.8554,
+      "raison": "pas de réciprocité"
+    },
+    {
+      "type": "manqué",
+      "a": 39956,
+      "b": 52441,
+      "nom_a": "Sardines méditerranéenne au citron",
+      "nom_b": "Sardine",
+      "score": null,
+      "raison": "jamais généré"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 39958,
+      "b": 52442,
+      "nom_a": "Sardines méditerranéenne à la harissa",
+      "nom_b": "Sardine",
+      "score": 0.84535,
+      "raison": "pas de réciprocité"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 39965,
+      "b": 59792,
+      "nom_a": "Thon entier à l'huile d'olive",
+      "nom_b": "Thon entier",
+      "score": 0.8418,
+      "raison": "pas de réciprocité"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 39967,
+      "b": 59739,
+      "nom_a": "Thon entier à l'huile d'olive",
+      "nom_b": "Thon entier",
+      "score": 0.84827,
+      "raison": "pas de réciprocité"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 39968,
+      "b": 59772,
+      "nom_a": "Thon entier à l'huile d'olive",
+      "nom_b": "Thon entier",
+      "score": 0.84956,
+      "raison": "pas de réciprocité"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 39979,
+      "b": 59788,
+      "nom_a": "Thon entier à l'huile végétale",
+      "nom_b": "Thon entier",
+      "score": 0.71016,
+      "raison": "pas de réciprocité"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 39981,
+      "b": 59725,
+      "nom_a": "Thon entier à l'huile végétale",
+      "nom_b": "Thon entier",
+      "score": 0.72064,
+      "raison": "pas de réciprocité"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 39982,
+      "b": 59756,
+      "nom_a": "Thon entier à l'huile végétale",
+      "nom_b": "Thon entier",
+      "score": 0.72797,
+      "raison": "pas de réciprocité"
+    },
+    {
+      "type": "manqué",
+      "a": 39983,
+      "b": 59731,
+      "nom_a": "Thon entier à l'huile végétale",
+      "nom_b": "Thon entier",
+      "score": null,
+      "raison": "jamais généré"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 39984,
+      "b": 59780,
+      "nom_a": "Thon entier à l'huile végétale",
+      "nom_b": "Thon entier",
+      "score": 0.72266,
+      "raison": "pas de réciprocité"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 39985,
+      "b": 59781,
+      "nom_a": "Thon entier à l'huile végétale",
+      "nom_b": "Thon entier",
+      "score": 0.69882,
+      "raison": "pas de réciprocité"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 39987,
+      "b": 59793,
+      "nom_a": "Thon entier à l'huile végétale",
+      "nom_b": "Thon entier",
+      "score": 0.70854,
+      "raison": "pas de réciprocité"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 39988,
+      "b": 59754,
+      "nom_a": "Thon entier à l'huile végétale",
+      "nom_b": "Thon entier",
+      "score": 0.7311,
+      "raison": "pas de réciprocité"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 39998,
+      "b": 59738,
+      "nom_a": "Thon entier à l'huile d'olive",
+      "nom_b": "Thon entier",
+      "score": 0.86474,
+      "raison": "pas de réciprocité"
+    },
+    {
+      "type": "manqué",
+      "a": 40211,
+      "b": 59762,
+      "nom_a": "Thon entier à l'huile végétale",
+      "nom_b": "Thon entier",
+      "score": null,
+      "raison": "jamais généré"
+    },
+    {
+      "type": "manqué",
+      "a": 40241,
+      "b": 59775,
+      "nom_a": "Thon entier à l'huile de tournesol",
+      "nom_b": "Lot: Thon entier",
+      "score": 0.63949,
+      "raison": null
+    },
+    {
+      "type": "envoyé en review",
+      "a": 42679,
+      "b": 59741,
+      "nom_a": "Thon entier à l'huile d'olive",
+      "nom_b": "Thon entier",
+      "score": 0.86982,
+      "raison": "pas de réciprocité"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 42680,
+      "b": 59786,
+      "nom_a": "Thon entier à l'huile d'olive",
+      "nom_b": "Thon entier",
+      "score": 0.84788,
+      "raison": "pas de réciprocité"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 42681,
+      "b": 59797,
+      "nom_a": "Thon entier à l'huile d'olive",
+      "nom_b": "Thon entier",
+      "score": 0.87288,
+      "raison": "pas de réciprocité"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 42682,
+      "b": 59768,
+      "nom_a": "Thon entier à l'huile d'olive",
+      "nom_b": "Thon entier",
+      "score": 0.8684,
+      "raison": "pas de réciprocité"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 42684,
+      "b": 59798,
+      "nom_a": "Thon entier à l'huile d'olive",
+      "nom_b": "Thon entier",
+      "score": 0.85921,
+      "raison": "pas de réciprocité"
+    },
+    {
+      "type": "manqué",
+      "a": 42687,
+      "b": 59734,
+      "nom_a": "Thon entier à l'huile de tournesol",
+      "nom_b": "Thon entier",
+      "score": null,
+      "raison": "jamais généré"
+    },
+    {
+      "type": "faux match",
+      "a": 42691,
+      "b": 59727,
+      "nom_a": "Thon entier au naturel",
+      "nom_b": "Thon entier",
+      "verite": "PRICE_COMPARABLE_GROUP",
+      "score": 0.87046
+    },
+    {
+      "type": "envoyé en review",
+      "a": 42691,
+      "b": 59730,
+      "nom_a": "Thon entier au naturel",
+      "nom_b": "Thon entier",
+      "score": 0.85063,
+      "raison": "pas de réciprocité"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 42693,
+      "b": 59802,
+      "nom_a": "Thon entier à l'huile de tournesol",
+      "nom_b": "Thon entier",
+      "score": 0.68733,
+      "raison": "pas de réciprocité"
+    },
+    {
+      "type": "manqué",
+      "a": 42694,
+      "b": 59727,
+      "nom_a": "Thon entier à l'huile de tournesol",
+      "nom_b": "Thon entier",
+      "score": null,
+      "raison": "jamais généré"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 42695,
+      "b": 59796,
+      "nom_a": "Thon entier à l'huile de tournesol",
+      "nom_b": "Thon entier",
+      "score": 0.70508,
+      "raison": "pas de réciprocité"
+    },
+    {
+      "type": "manqué",
+      "a": 42698,
+      "b": 59782,
+      "nom_a": "Thon entier à l'huile de tournesol",
+      "nom_b": "Thon entier",
+      "score": null,
+      "raison": "jamais généré"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 42699,
+      "b": 59753,
+      "nom_a": "Thon entier à l'huile de tournesol",
+      "nom_b": "Thon entier",
+      "score": 0.68661,
+      "raison": "pas de réciprocité"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 42700,
+      "b": 59743,
+      "nom_a": "Thon entier à l'huile d'olive sans sel ajouté",
+      "nom_b": "Thon entier sans sel",
+      "score": 0.85391,
+      "raison": "pas de réciprocité"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 42708,
+      "b": 59769,
+      "nom_a": "Thon entier à l'huile d'olive",
+      "nom_b": "Thon entier",
+      "score": 0.86829,
+      "raison": "pas de réciprocité"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 42709,
+      "b": 59763,
+      "nom_a": "Thon entier à l'huile de tournesol",
+      "nom_b": "Thon entier",
+      "score": 0.6592,
+      "raison": "pas de réciprocité"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 42711,
+      "b": 59766,
+      "nom_a": "Thon entier à l'huile d'olive",
+      "nom_b": "Thon entier",
+      "score": 0.87057,
+      "raison": "pas de réciprocité"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 42714,
+      "b": 59736,
+      "nom_a": "Thon entier à l'huile d'olive",
+      "nom_b": "Thon entier",
+      "score": 0.87637,
+      "raison": "pas de réciprocité"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 42721,
+      "b": 59751,
+      "nom_a": "Thon en morceaux  à l'huile de tournesol",
+      "nom_b": "Thon en morceaux",
+      "score": 0.73433,
+      "raison": "pas de réciprocité"
+    },
+    {
+      "type": "faux match",
+      "a": 42728,
+      "b": 59753,
+      "nom_a": "Thon entier au naturel",
+      "nom_b": "Thon entier",
+      "verite": "PRICE_COMPARABLE_GROUP",
+      "score": 0.85396
+    },
+    {
+      "type": "envoyé en review",
+      "a": 42728,
+      "b": 59755,
+      "nom_a": "Thon entier au naturel",
+      "nom_b": "Thon entier",
+      "score": 0.8201,
+      "raison": "pas de réciprocité"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 42729,
+      "b": 59800,
+      "nom_a": "Thon entier à l'huile d'olive",
+      "nom_b": "Thon entier",
+      "score": 0.87305,
+      "raison": "pas de réciprocité"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 42730,
+      "b": 59777,
+      "nom_a": "Thon en morceaux à l'huile de tournesol",
+      "nom_b": "Thon en morceaux",
+      "score": 0.71527,
+      "raison": "pas de réciprocité"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 42732,
+      "b": 59790,
+      "nom_a": "Thon entier à l'huile d'olive",
+      "nom_b": "Thon entier",
+      "score": 0.86971,
+      "raison": "pas de réciprocité"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 42740,
+      "b": 59721,
+      "nom_a": "Thon en morceaux à l'huile de tournesol",
+      "nom_b": "Thon en morceaux",
+      "score": 0.94889,
+      "raison": "pas de réciprocité"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 42741,
+      "b": 50472,
+      "nom_a": "Thon en filet à l'huile d'olive",
+      "nom_b": "Filets de thon",
+      "score": 0.8522,
+      "raison": "pas de réciprocité"
+    },
+    {
+      "type": "faux match",
+      "a": 43341,
+      "b": 65540,
+      "nom_a": "Huile végétale",
+      "nom_b": "Huile végétale",
+      "verite": "PRICE_COMPARABLE_GROUP",
+      "score": 0.97413
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43346,
+      "b": 67659,
+      "nom_a": "Huile d'olive extra vierge",
+      "nom_b": "Huile d'olive extra vierge",
+      "score": 0.92644,
+      "raison": "pas de réciprocité"
+    },
+    {
+      "type": "faux match",
+      "a": 43346,
+      "b": 67660,
+      "nom_a": "Huile d'olive extra vierge",
+      "nom_b": "Huile d'olive extra vierge",
+      "verite": "NOT_SAME_PRODUCT",
+      "score": 0.92644
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43354,
+      "b": 53478,
+      "nom_a": "Huile d'olive extra vierge",
+      "nom_b": "Huile olive extra vierge",
+      "score": 0.80209,
+      "raison": "pas de réciprocité"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43354,
+      "b": 53479,
+      "nom_a": "Huile d'olive extra vierge",
+      "nom_b": "Huile d'olive extra vierge",
+      "score": 0.86563,
+      "raison": "pas de réciprocité"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43354,
+      "b": 53482,
+      "nom_a": "Huile d'olive extra vierge",
+      "nom_b": "Huile d'olive extra vierge",
+      "score": 0.87668,
+      "raison": "pas de réciprocité"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43357,
+      "b": 67678,
+      "nom_a": "Huile d'olive extra vierge",
+      "nom_b": "Huile d'olive extra vierge",
+      "score": 0.80908,
+      "raison": "pas de réciprocité"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43361,
+      "b": 53480,
+      "nom_a": "Préparation alimentaire d'huile d'olive au citron",
+      "nom_b": "Huile d'olive extra vierge",
+      "score": 0.68307,
+      "raison": "pas de réciprocité"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43367,
+      "b": 65513,
+      "nom_a": "Huile de maïs",
+      "nom_b": "Huile de maïs",
+      "score": 0.90452,
+      "raison": "pas de réciprocité"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43371,
+      "b": 65533,
+      "nom_a": "Huile de friture",
+      "nom_b": "Huile de friture",
+      "score": 0.82951,
+      "raison": "pas de réciprocité"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43383,
+      "b": 53477,
+      "nom_a": "Préparation alimentaire d'huile d'olive au piment",
+      "nom_b": "Huile d'olive extra vierge",
+      "score": 0.76248,
+      "raison": "pas de réciprocité"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43384,
+      "b": 67666,
+      "nom_a": "Huile d'olive extra vierge",
+      "nom_b": "Huile d'olive extra vierge",
+      "score": 0.93736,
+      "raison": "pas de réciprocité"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43385,
+      "b": 53483,
+      "nom_a": "Préparation alimentaire d'huile d'olives et herbes",
+      "nom_b": "Huile d'olive extra vierge",
+      "score": 0.74152,
+      "raison": "pas de réciprocité"
+    }
+  ],
+  "sensibilite_plancher": [
+    {
+      "plancher cosinus": 0.7,
+      "liens": 295,
+      "revue": 40308,
+      "P": 0.8049,
+      "R": 0.3687,
+      "F1": 0.5057,
+      "F1 décisif": 0.8462
+    },
+    {
+      "plancher cosinus": 0.75,
+      "liens": 285,
+      "revue": 32385,
+      "P": 0.8049,
+      "R": 0.3687,
+      "F1": 0.5057,
+      "F1 décisif": 0.8302
+    },
+    {
+      "plancher cosinus": 0.8,
+      "liens": 257,
+      "revue": 23550,
+      "P": 0.8025,
+      "R": 0.3631,
+      "F1": 0.5,
+      "F1 décisif": 0.7975
+    },
+    {
+      "plancher cosinus": 0.85,
+      "liens": 219,
+      "revue": 14788,
+      "P": 0.8158,
+      "R": 0.3464,
+      "F1": 0.4863,
+      "F1 décisif": 0.6927
+    },
+    {
+      "plancher cosinus": 0.9,
+      "liens": 155,
+      "revue": 7418,
+      "P": 0.8727,
+      "R": 0.2682,
+      "F1": 0.4103,
+      "F1 décisif": 0.6316
+    }
+  ],
+  "garde_quantite": {
+    "declenchements": 29749,
+    "scope": "TOUS",
+    "paires_annotees_evaluees": 697,
+    "automatique": {
+      "precision": 0.8049,
+      "rappel": 0.3687,
+      "f1": 0.5057,
+      "tp": 66,
+      "fp": 16,
+      "fn": 113,
+      "tn": 502
+    },
+    "decisif": {
+      "precision": 0.8049,
+      "rappel": 0.8571,
+      "f1": 0.8302,
+      "tp": 66,
+      "fp": 16,
+      "fn": 11,
+      "tn": 160
+    },
+    "abstentions_sur_annotees": 444,
+    "taux_abstention": 0.637,
+    "abstentions_totales": 13746,
+    "matchs_proposes_total": 217,
+    "confusion": {
+      "NOT_SAME_PRODUCT→ABSTAIN": 123,
+      "NOT_SAME_PRODUCT→MATCH": 5,
+      "NOT_SAME_PRODUCT→NON_MATCH": 89,
+      "PRICE_COMPARABLE_GROUP→ABSTAIN": 219,
+      "PRICE_COMPARABLE_GROUP→MATCH": 11,
+      "PRICE_COMPARABLE_GROUP→NON_MATCH": 71,
+      "SAME_PRODUCT→ABSTAIN": 102,
+      "SAME_PRODUCT→MATCH": 66,
+      "SAME_PRODUCT→NON_MATCH": 11
+    }
+  },
+  "generalisation": {
+    "sans_annotation": {
+      "scope": "TOUS",
+      "paires_annotees_evaluees": 279,
+      "automatique": {
+        "precision": 0.8056,
+        "rappel": 0.4028,
+        "f1": 0.537,
+        "tp": 29,
+        "fp": 7,
+        "fn": 43,
+        "tn": 200
+      },
+      "decisif": {
+        "precision": 0.8056,
+        "rappel": 0.9062,
+        "f1": 0.8529,
+        "tp": 29,
+        "fp": 7,
+        "fn": 3,
+        "tn": 72
+      },
+      "abstentions_sur_annotees": 168,
+      "taux_abstention": 0.6022,
+      "abstentions_totales": 32385,
+      "matchs_proposes_total": 285,
+      "confusion": {
+        "NOT_SAME_PRODUCT→ABSTAIN": 40,
+        "NOT_SAME_PRODUCT→MATCH": 2,
+        "NOT_SAME_PRODUCT→NON_MATCH": 44,
+        "PRICE_COMPARABLE_GROUP→ABSTAIN": 88,
+        "PRICE_COMPARABLE_GROUP→MATCH": 5,
+        "PRICE_COMPARABLE_GROUP→NON_MATCH": 28,
+        "SAME_PRODUCT→ABSTAIN": 40,
+        "SAME_PRODUCT→MATCH": 29,
+        "SAME_PRODUCT→NON_MATCH": 3
+      }
+    },
+    "avec_annotation": {
+      "scope": "TOUS",
+      "paires_annotees_evaluees": 279,
+      "automatique": {
+        "precision": 0.5679,
+        "rappel": 0.6389,
+        "f1": 0.6013,
+        "tp": 46,
+        "fp": 35,
+        "fn": 26,
+        "tn": 172
+      },
+      "decisif": {
+        "precision": 0.5679,
+        "rappel": 0.8846,
+        "f1": 0.6917,
+        "tp": 46,
+        "fp": 35,
+        "fn": 6,
+        "tn": 92
+      },
+      "abstentions_sur_annotees": 100,
+      "taux_abstention": 0.3584,
+      "abstentions_totales": 20984,
+      "matchs_proposes_total": 3035,
+      "confusion": {
+        "NOT_SAME_PRODUCT→ABSTAIN": 23,
+        "NOT_SAME_PRODUCT→MATCH": 7,
+        "NOT_SAME_PRODUCT→NON_MATCH": 56,
+        "PRICE_COMPARABLE_GROUP→ABSTAIN": 57,
+        "PRICE_COMPARABLE_GROUP→MATCH": 28,
+        "PRICE_COMPARABLE_GROUP→NON_MATCH": 36,
+        "SAME_PRODUCT→ABSTAIN": 20,
+        "SAME_PRODUCT→MATCH": 46,
+        "SAME_PRODUCT→NON_MATCH": 6
+      }
+    },
+    "taille_apprentissage": 418,
+    "taille_test": 279
+  },
+  "referentiels": {
+    "referentiels": 285,
+    "offres_couvertes": 570,
+    "offres_scope": 2000,
+    "taux_couverture": 0.285,
+    "distribution_tailles": {
+      "2": 285
+    },
+    "violations_une_offre_par_site": 0,
+    "coherence_verite_terrain": {
+      "memes_produits_regroupes": 66,
+      "memes_produits_separes": 113,
+      "produits_distincts_separes": 502,
+      "produits_distincts_fusionnes": 16
+    }
+  },
+  "temps_s": {
+    "blocking": 0.08
+  }
+}

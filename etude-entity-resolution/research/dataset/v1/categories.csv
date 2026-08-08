@@ -1,0 +1,64 @@
+id,code,label,parent_id,niveau,is_leaf
+20,alimentaire,Alimentaire,,0,False
+68,alimentaire.bio_dietetique,"Bio, Sans Gluten et Diététique",20,1,True
+11,alimentaire.boissons,Boissons,20,1,True
+83,alimentaire.boissons.thes_infusions,Thés et infusions,11,2,True
+67,alimentaire.boulangerie,Boulangerie,20,1,True
+9,alimentaire.cremerie,Crèmerie,20,1,False
+4,alimentaire.cremerie.beurre,Beurre,9,2,True
+59,alimentaire.cremerie.creme_fraiche,Crème fraîche,9,2,True
+3,alimentaire.cremerie.fromage,Fromage,9,2,True
+1,alimentaire.cremerie.lait,Lait,9,2,True
+76,alimentaire.cremerie.lait_industriel_bebe,Laits infantiles,9,2,True
+2,alimentaire.cremerie.yaourt,Yaourt,9,2,True
+10,alimentaire.epicerie_salee,Épicerie Salée,20,1,False
+54,alimentaire.epicerie_salee.barquettes,Barquettes et fonds à garnir,10,2,True
+6,alimentaire.epicerie_salee.conserves_poisson,Conserves de poisson,10,2,True
+52,alimentaire.epicerie_salee.farines_semoules,Farines et Semoules,10,2,True
+80,alimentaire.epicerie_salee.fruits_secs,Fruits secs,10,2,True
+8,alimentaire.epicerie_salee.huiles,Huiles,10,2,True
+5,alimentaire.epicerie_salee.pates_riz_couscous,"Pâtes, Riz et Couscous",10,2,True
+58,alimentaire.epicerie_salee.plats_cuisines,Plats cuisinés,10,2,True
+53,alimentaire.epicerie_salee.produits_asiatiques,Produits asiatiques,10,2,True
+7,alimentaire.epicerie_salee.sauces_assaisonnements,Sauces et Assaisonnements,10,2,True
+63,alimentaire.epicerie_salee.snacks_aperitifs,Snacks et Apéritifs,10,2,True
+62,alimentaire.epicerie_sucree,Épicerie Sucrée,20,1,False
+64,alimentaire.epicerie_sucree.biscuits_gateaux,Biscuits et Gâteaux,62,2,True
+60,alimentaire.epicerie_sucree.cereales,Céréales,,2,True
+65,alimentaire.epicerie_sucree.confiserie,Confiserie,62,2,True
+78,alimentaire.epicerie_sucree.confitures_miels,Confitures et Miels,62,2,True
+66,alimentaire.epicerie_sucree.desserts_preparation,Desserts à préparer,62,2,True
+75,alimentaire.epicerie_sucree.fruits_sirops,Fruits au sirop,62,2,True
+61,alimentaire.epicerie_sucree.pates_a_tartiner,Pâtes à tartiner,,2,True
+79,alimentaire.epicerie_sucree.petit_dejeuner,Petit déjeuner,62,2,True
+74,alimentaire.epicerie_sucree.sucre_edulcorants,Sucres et Édulcorants,62,2,True
+69,alimentaire.marche,Le marché,20,1,False
+86,alimentaire.marche.boucherie_viande,Boucherie et viandes,69,2,True
+82,alimentaire.marche.poissons_crustaces,Poissons et crustacés,69,2,True
+81,alimentaire.marche.volaille,Volaille,69,2,True
+12,alimentaire.surgeles,Surgelés,20,1,True
+23,animalerie,Animalerie,,0,False
+56,animalerie.accessoires,Accessoires animalerie,23,1,True
+18,animalerie.chat,Chat,23,1,True
+19,animalerie.chien,Chien,23,1,True
+22,entretien,Entretien,,0,False
+85,entretien.balais_accessoires,Balais et accessoires de nettoyage,22,1,True
+77,entretien.emballages_alimentaires,Emballages alimentaires,22,1,True
+16,entretien.linge,Entretien du linge,22,1,True
+17,entretien.maison,Entretien de la maison,22,1,True
+73,entretien.papiers,Papiers et essuie-tout,22,1,True
+84,entretien.sacs_poubelles,Sacs poubelles,22,1,True
+55,entretien.vaisselle,Vaisselle,22,1,True
+21,hygiene_beaute,Hygiène et Beauté,,0,False
+15,hygiene_beaute.bebe,Bébé,21,1,True
+13,hygiene_beaute.cheveux,Cheveux,21,1,True
+14,hygiene_beaute.corps,Corps,21,1,True
+51,hygiene_beaute.coton,Coton,21,1,True
+47,hygiene_beaute.dentaire,Hygiène dentaire,21,1,True
+49,hygiene_beaute.hygiene_intime,Hygiène intime,21,1,True
+50,hygiene_beaute.maquillage,Maquillage,21,1,True
+72,hygiene_beaute.ongles,Soin des ongles,21,1,True
+57,hygiene_beaute.parfums,Parfums et eaux de toilette,21,1,True
+70,hygiene_beaute.rasage_epilation,Rasage et Épilation,21,1,True
+71,hygiene_beaute.solaire,Soins solaires,21,1,True
+48,hygiene_beaute.visage,Soin du visage,21,1,True

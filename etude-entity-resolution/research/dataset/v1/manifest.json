@@ -1,0 +1,105 @@
+{
+  "version": "v1",
+  "genere_le": "2026-08-08T13:57:45.724648+00:00",
+  "scopes": [
+    "alimentaire.epicerie_salee.huiles",
+    "alimentaire.epicerie_salee.conserves_poisson",
+    "alimentaire.epicerie_salee.sauces_assaisonnements",
+    "hygiene_beaute.dentaire"
+  ],
+  "parents_contexte": [
+    "alimentaire.epicerie_salee",
+    "hygiene_beaute"
+  ],
+  "sites": [
+    4,
+    6
+  ],
+  "totaux": {
+    "offres": 2264,
+    "offres_scope": 2000,
+    "offres_contexte": 264,
+    "offres_sans_fingerprint": 6,
+    "paires_annotees": 697,
+    "clusters": 184,
+    "categories": 63
+  },
+  "labels": {
+    "SAME_PRODUCT": 179,
+    "NOT_SAME_PRODUCT": 217,
+    "PRICE_COMPARABLE_GROUP": 301
+  },
+  "resolution_labels": {
+    "memory_active": 1721,
+    "resolved": 755,
+    "dropped_out_of_scope": 966,
+    "dropped_same_site": 0,
+    "paires_reannotees": 58,
+    "paires_en_conflit": 14,
+    "paires_uniques": 697
+  },
+  "kg": {
+    "product_type_rules": 697,
+    "variant_rules": 1480,
+    "variant_policies": 120,
+    "attribute_definitions": 2,
+    "attribute_aliases": 4,
+    "attribute_value_aliases": 2,
+    "marque_aliases": 3,
+    "product_kind_leaf": 300
+  },
+  "par_scope": {
+    "alimentaire.epicerie_salee.huiles": {
+      "offres": 204,
+      "par_site": {
+        "4": 114,
+        "6": 90
+      },
+      "paires_annotees": 95,
+      "produit_cartesien": 10260
+    },
+    "alimentaire.epicerie_salee.conserves_poisson": {
+      "offres": 248,
+      "par_site": {
+        "4": 133,
+        "6": 115
+      },
+      "paires_annotees": 188,
+      "produit_cartesien": 15295
+    },
+    "alimentaire.epicerie_salee.sauces_assaisonnements": {
+      "offres": 951,
+      "par_site": {
+        "4": 405,
+        "6": 546
+      },
+      "paires_annotees": 125,
+      "produit_cartesien": 221130
+    },
+    "hygiene_beaute.dentaire": {
+      "offres": 597,
+      "par_site": {
+        "4": 329,
+        "6": 268
+      },
+      "paires_annotees": 290,
+      "produit_cartesien": 88172
+    }
+  },
+  "checksums": {
+    "offers.csv": "742a711679d7b74b",
+    "offers_raw.jsonl": "3ce47387fdbb5bb8",
+    "reference_specs.jsonl": "9a17bbd7f8d6345c",
+    "gold_pairs.csv": "2ea47b49227af7d7",
+    "reference_clusters.csv": "6a9eeceee7905757",
+    "categories.csv": "e664d69a7d745e19",
+    "kg/product_type_rules.json": "b88409134711ea89",
+    "kg/variant_rules.json": "3bae2a94f4d44dea",
+    "kg/variant_policies.json": "21f3ad72288362d4",
+    "kg/attribute_definitions.json": "693e6dfdf4683183",
+    "kg/attribute_aliases.json": "6c3c2e8e8416d56d",
+    "kg/attribute_value_aliases.json": "49d6eb8932c8ef78",
+    "kg/marque_aliases.json": "07730c7b6e4fbbcc",
+    "kg/product_kind_leaf.json": "32af8d7adaa89aa3"
+  }
+}

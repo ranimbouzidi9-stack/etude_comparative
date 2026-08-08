@@ -1,0 +1,1091 @@
+{
+  "pipeline": "01_connaissance_metier",
+  "famille": "règles + graphe de connaissance",
+  "dataset": "v1",
+  "source_des_chiffres": "sorties gelées du système en production, régime à froid",
+  "blocking": {
+    "alimentaire.epicerie_salee.huiles": {
+      "scope": "alimentaire.epicerie_salee.huiles",
+      "paires_possibles": 10260,
+      "paires_candidates": 97,
+      "reduction_ratio": 0.990546,
+      "vrais_matchs_connus": 50,
+      "vrais_matchs_retenus": 50,
+      "pairs_completeness": 1.0,
+      "paires_annotees_retenues": 94,
+      "paires_annotees_total": 95,
+      "pairs_quality_sur_annotees": 0.5319,
+      "candidates_non_annotees": 3
+    },
+    "alimentaire.epicerie_salee.conserves_poisson": {
+      "scope": "alimentaire.epicerie_salee.conserves_poisson",
+      "paires_possibles": 15295,
+      "paires_candidates": 189,
+      "reduction_ratio": 0.987643,
+      "vrais_matchs_connus": 47,
+      "vrais_matchs_retenus": 47,
+      "pairs_completeness": 1.0,
+      "paires_annotees_retenues": 187,
+      "paires_annotees_total": 188,
+      "pairs_quality_sur_annotees": 0.2513,
+      "candidates_non_annotees": 2
+    },
+    "alimentaire.epicerie_salee.sauces_assaisonnements": {
+      "scope": "alimentaire.epicerie_salee.sauces_assaisonnements",
+      "paires_possibles": 221130,
+      "paires_candidates": 135,
+      "reduction_ratio": 0.999389,
+      "vrais_matchs_connus": 45,
+      "vrais_matchs_retenus": 45,
+      "pairs_completeness": 1.0,
+      "paires_annotees_retenues": 123,
+      "paires_annotees_total": 125,
+      "pairs_quality_sur_annotees": 0.3659,
+      "candidates_non_annotees": 12
+    },
+    "hygiene_beaute.dentaire": {
+      "scope": "hygiene_beaute.dentaire",
+      "paires_possibles": 88172,
+      "paires_candidates": 351,
+      "reduction_ratio": 0.996019,
+      "vrais_matchs_connus": 37,
+      "vrais_matchs_retenus": 36,
+      "pairs_completeness": 0.973,
+      "paires_annotees_retenues": 251,
+      "paires_annotees_total": 290,
+      "pairs_quality_sur_annotees": 0.1434,
+      "candidates_non_annotees": 100
+    },
+    "TOUS": {
+      "scope": "TOUS",
+      "paires_possibles": 1281408,
+      "paires_candidates": 772,
+      "reduction_ratio": 0.999398,
+      "vrais_matchs_connus": 179,
+      "vrais_matchs_retenus": 178,
+      "pairs_completeness": 0.9944,
+      "paires_annotees_retenues": 655,
+      "paires_annotees_total": 697,
+      "pairs_quality_sur_annotees": 0.2718,
+      "candidates_non_annotees": 117
+    }
+  },
+  "froid": {
+    "alimentaire.epicerie_salee.huiles": {
+      "scope": "alimentaire.epicerie_salee.huiles",
+      "paires_annotees_evaluees": 95,
+      "automatique": {
+        "precision": 0.8511,
+        "rappel": 0.8,
+        "f1": 0.8247,
+        "tp": 40,
+        "fp": 7,
+        "fn": 10,
+        "tn": 38
+      },
+      "decisif": {
+        "precision": 0.8511,
+        "rappel": 0.8696,
+        "f1": 0.8602,
+        "tp": 40,
+        "fp": 7,
+        "fn": 6,
+        "tn": 31
+      },
+      "abstentions_sur_annotees": 11,
+      "taux_abstention": 0.1158,
+      "abstentions_totales": 487,
+      "matchs_proposes_total": 144,
+      "confusion": {
+        "NOT_SAME_PRODUCT→MATCH": 4,
+        "NOT_SAME_PRODUCT→NON_MATCH": 7,
+        "PRICE_COMPARABLE_GROUP→ABSTAIN": 7,
+        "PRICE_COMPARABLE_GROUP→MATCH": 3,
+        "PRICE_COMPARABLE_GROUP→NON_MATCH": 24,
+        "SAME_PRODUCT→ABSTAIN": 4,
+        "SAME_PRODUCT→MATCH": 40,
+        "SAME_PRODUCT→NON_MATCH": 6
+      }
+    },
+    "alimentaire.epicerie_salee.conserves_poisson": {
+      "scope": "alimentaire.epicerie_salee.conserves_poisson",
+      "paires_annotees_evaluees": 188,
+      "automatique": {
+        "precision": 0.9792,
+        "rappel": 1.0,
+        "f1": 0.9895,
+        "tp": 47,
+        "fp": 1,
+        "fn": 0,
+        "tn": 140
+      },
+      "decisif": {
+        "precision": 0.9792,
+        "rappel": 1.0,
+        "f1": 0.9895,
+        "tp": 47,
+        "fp": 1,
+        "fn": 0,
+        "tn": 101
+      },
+      "abstentions_sur_annotees": 39,
+      "taux_abstention": 0.2074,
+      "abstentions_totales": 487,
+      "matchs_proposes_total": 144,
+      "confusion": {
+        "NOT_SAME_PRODUCT→ABSTAIN": 1,
+        "NOT_SAME_PRODUCT→NON_MATCH": 12,
+        "PRICE_COMPARABLE_GROUP→ABSTAIN": 38,
+        "PRICE_COMPARABLE_GROUP→MATCH": 1,
+        "PRICE_COMPARABLE_GROUP→NON_MATCH": 89,
+        "SAME_PRODUCT→MATCH": 47
+      }
+    },
+    "alimentaire.epicerie_salee.sauces_assaisonnements": {
+      "scope": "alimentaire.epicerie_salee.sauces_assaisonnements",
+      "paires_annotees_evaluees": 125,
+      "automatique": {
+        "precision": 1.0,
+        "rappel": 0.4889,
+        "f1": 0.6567,
+        "tp": 22,
+        "fp": 0,
+        "fn": 23,
+        "tn": 80
+      },
+      "decisif": {
+        "precision": 1.0,
+        "rappel": 1.0,
+        "f1": 1.0,
+        "tp": 22,
+        "fp": 0,
+        "fn": 0,
+        "tn": 5
+      },
+      "abstentions_sur_annotees": 98,
+      "taux_abstention": 0.784,
+      "abstentions_totales": 487,
+      "matchs_proposes_total": 144,
+      "confusion": {
+        "NOT_SAME_PRODUCT→ABSTAIN": 23,
+        "NOT_SAME_PRODUCT→NON_MATCH": 3,
+        "PRICE_COMPARABLE_GROUP→ABSTAIN": 52,
+        "PRICE_COMPARABLE_GROUP→NON_MATCH": 2,
+        "SAME_PRODUCT→ABSTAIN": 23,
+        "SAME_PRODUCT→MATCH": 22
+      }
+    },
+    "hygiene_beaute.dentaire": {
+      "scope": "hygiene_beaute.dentaire",
+      "paires_annotees_evaluees": 290,
+      "automatique": {
+        "precision": 0.8333,
+        "rappel": 0.4054,
+        "f1": 0.5455,
+        "tp": 15,
+        "fp": 3,
+        "fn": 22,
+        "tn": 250
+      },
+      "decisif": {
+        "precision": 0.8333,
+        "rappel": 0.9375,
+        "f1": 0.8824,
+        "tp": 15,
+        "fp": 3,
+        "fn": 1,
+        "tn": 38
+      },
+      "abstentions_sur_annotees": 233,
+      "taux_abstention": 0.8034,
+      "abstentions_totales": 487,
+      "matchs_proposes_total": 144,
+      "confusion": {
+        "NOT_SAME_PRODUCT→ABSTAIN": 134,
+        "NOT_SAME_PRODUCT→NON_MATCH": 33,
+        "PRICE_COMPARABLE_GROUP→ABSTAIN": 78,
+        "PRICE_COMPARABLE_GROUP→MATCH": 3,
+        "PRICE_COMPARABLE_GROUP→NON_MATCH": 5,
+        "SAME_PRODUCT→ABSTAIN": 21,
+        "SAME_PRODUCT→MATCH": 15,
+        "SAME_PRODUCT→NON_MATCH": 1
+      }
+    },
+    "TOUS": {
+      "scope": "TOUS",
+      "paires_annotees_evaluees": 697,
+      "automatique": {
+        "precision": 0.9185,
+        "rappel": 0.6927,
+        "f1": 0.7898,
+        "tp": 124,
+        "fp": 11,
+        "fn": 55,
+        "tn": 507
+      },
+      "decisif": {
+        "precision": 0.9185,
+        "rappel": 0.9466,
+        "f1": 0.9323,
+        "tp": 124,
+        "fp": 11,
+        "fn": 7,
+        "tn": 174
+      },
+      "abstentions_sur_annotees": 381,
+      "taux_abstention": 0.5466,
+      "abstentions_totales": 487,
+      "matchs_proposes_total": 144,
+      "confusion": {
+        "NOT_SAME_PRODUCT→ABSTAIN": 158,
+        "NOT_SAME_PRODUCT→MATCH": 4,
+        "NOT_SAME_PRODUCT→NON_MATCH": 55,
+        "PRICE_COMPARABLE_GROUP→ABSTAIN": 175,
+        "PRICE_COMPARABLE_GROUP→MATCH": 7,
+        "PRICE_COMPARABLE_GROUP→NON_MATCH": 119,
+        "SAME_PRODUCT→ABSTAIN": 48,
+        "SAME_PRODUCT→MATCH": 124,
+        "SAME_PRODUCT→NON_MATCH": 7
+      }
+    }
+  },
+  "erreurs_froid": [
+    {
+      "type": "faux match",
+      "a": 42719,
+      "b": 59783,
+      "nom_a": "Thon entier à l'huile d'olive",
+      "nom_b": "Thon entier",
+      "verite": "PRICE_COMPARABLE_GROUP",
+      "score": 0.9538
+    },
+    {
+      "type": "faux match",
+      "a": 43341,
+      "b": 65540,
+      "nom_a": "Huile végétale",
+      "nom_b": "Huile végétale",
+      "verite": "PRICE_COMPARABLE_GROUP",
+      "score": 1.0
+    },
+    {
+      "type": "faux match",
+      "a": 43346,
+      "b": 67660,
+      "nom_a": "Huile d'olive extra vierge",
+      "nom_b": "Huile d'olive extra vierge",
+      "verite": "NOT_SAME_PRODUCT",
+      "score": 1.0
+    },
+    {
+      "type": "faux match",
+      "a": 43353,
+      "b": 67666,
+      "nom_a": "Huile d'olive extra vierge",
+      "nom_b": "Huile d'olive extra vierge",
+      "verite": "NOT_SAME_PRODUCT",
+      "score": 1.0
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43354,
+      "b": 53478,
+      "nom_a": "Huile d'olive extra vierge",
+      "nom_b": "Huile olive extra vierge",
+      "score": 0.9361,
+      "raison": "format"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43354,
+      "b": 53479,
+      "nom_a": "Huile d'olive extra vierge",
+      "nom_b": "Huile d'olive extra vierge",
+      "score": 0.896,
+      "raison": "format"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43354,
+      "b": 53482,
+      "nom_a": "Huile d'olive extra vierge",
+      "nom_b": "Huile d'olive extra vierge",
+      "score": 0.9298,
+      "raison": "format"
+    },
+    {
+      "type": "manqué",
+      "a": 43361,
+      "b": 53480,
+      "nom_a": "Préparation alimentaire d'huile d'olive au citron",
+      "nom_b": "Huile d'olive extra vierge",
+      "score": 0.7211,
+      "raison": "product_kind"
+    },
+    {
+      "type": "faux match",
+      "a": 43380,
+      "b": 67666,
+      "nom_a": "Huile d'olive extra vierge",
+      "nom_b": "Huile d'olive extra vierge",
+      "verite": "NOT_SAME_PRODUCT",
+      "score": 1.0
+    },
+    {
+      "type": "manqué",
+      "a": 43383,
+      "b": 53477,
+      "nom_a": "Préparation alimentaire d'huile d'olive au piment",
+      "nom_b": "Huile d'olive extra vierge",
+      "score": 0.7388,
+      "raison": "product_kind"
+    },
+    {
+      "type": "manqué",
+      "a": 43385,
+      "b": 53483,
+      "nom_a": "Préparation alimentaire d'huile d'olives et herbes",
+      "nom_b": "Huile d'olive extra vierge",
+      "score": 0.7283,
+      "raison": "product_kind"
+    },
+    {
+      "type": "faux match",
+      "a": 43394,
+      "b": 67682,
+      "nom_a": "Huile d'olive extra vierge",
+      "nom_b": "Huile d'olive extra vierge",
+      "verite": "PRICE_COMPARABLE_GROUP",
+      "score": 1.0
+    },
+    {
+      "type": "manqué",
+      "a": 43396,
+      "b": 67672,
+      "nom_a": "Huile d'olive",
+      "nom_b": "Huile d'olive pomace",
+      "score": 0.8155,
+      "raison": "product_kind"
+    },
+    {
+      "type": "faux match",
+      "a": 43403,
+      "b": 67664,
+      "nom_a": "Huile d'olive extra vierge",
+      "nom_b": "Huile d'olive extra vierge",
+      "verite": "PRICE_COMPARABLE_GROUP",
+      "score": 1.0
+    },
+    {
+      "type": "faux match",
+      "a": 43403,
+      "b": 67681,
+      "nom_a": "Huile d'olive extra vierge",
+      "nom_b": "Huile d'olive extra vierge",
+      "verite": "NOT_SAME_PRODUCT",
+      "score": 1.0
+    },
+    {
+      "type": "manqué",
+      "a": 43404,
+      "b": 53479,
+      "nom_a": "Huile d'olive et basilic",
+      "nom_b": "Huile d'olive extra vierge",
+      "score": 0.7929,
+      "raison": "product_kind"
+    },
+    {
+      "type": "manqué",
+      "a": 43410,
+      "b": 53482,
+      "nom_a": "Préparation alimentaire d'huile d'olive et romarin",
+      "nom_b": "Huile d'olive extra vierge",
+      "score": 0.7338,
+      "raison": "product_kind"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43431,
+      "b": 67679,
+      "nom_a": "Huile d'olive extra vierge",
+      "nom_b": "Huile d'olive extra vierge bio",
+      "score": 0.9347,
+      "raison": "bio"
+    },
+    {
+      "type": "faux match",
+      "a": 43504,
+      "b": 59916,
+      "nom_a": "Dentifrice Optic White Lasting White",
+      "nom_b": "Dentifrice",
+      "verite": "PRICE_COMPARABLE_GROUP",
+      "score": 1.0
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43507,
+      "b": 59916,
+      "nom_a": "Dentifrice Optic White",
+      "nom_b": "Dentifrice",
+      "score": 0.9362,
+      "raison": "variant_signature"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43507,
+      "b": 59918,
+      "nom_a": "Dentifrice Optic White",
+      "nom_b": "Dentifrice",
+      "score": 0.9306,
+      "raison": "gamme"
+    },
+    {
+      "type": "manqué",
+      "a": 43515,
+      "b": 59871,
+      "nom_a": "Dentifrice Smile Barbie",
+      "nom_b": "Dentifrice pour enfant",
+      "score": null,
+      "raison": "jamais généré"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43517,
+      "b": 59864,
+      "nom_a": "Dentifrice Complete 7 Mouthwash",
+      "nom_b": "Dentifrice",
+      "score": 0.9271,
+      "raison": null
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43521,
+      "b": 59826,
+      "nom_a": "Dentifrice protection anti carie",
+      "nom_b": "Dentifrice",
+      "score": 0.9074,
+      "raison": null
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43524,
+      "b": 59824,
+      "nom_a": "Dentifrice Herbal",
+      "nom_b": "Dentifrice",
+      "score": 0.8993,
+      "raison": "gamme"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43529,
+      "b": 59830,
+      "nom_a": "Dentifrice Triple Action",
+      "nom_b": "Dentifrice",
+      "score": 0.9347,
+      "raison": null
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43531,
+      "b": 59837,
+      "nom_a": "Dentifrice blancheur",
+      "nom_b": "Dentifrice",
+      "score": 0.8733,
+      "raison": "gamme"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43532,
+      "b": 59891,
+      "nom_a": "Dentifrice blancheur",
+      "nom_b": "Dentifrice",
+      "score": 0.8733,
+      "raison": "gamme"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43542,
+      "b": 59868,
+      "nom_a": "Dentifrice Crest 3D White 100ml",
+      "nom_b": "Dentifrice",
+      "score": 0.9105,
+      "raison": null
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43543,
+      "b": 59907,
+      "nom_a": "Dentifrice White Now",
+      "nom_b": "Dentifrice",
+      "score": 0.8733,
+      "raison": "gamme"
+    },
+    {
+      "type": "faux match",
+      "a": 43543,
+      "b": 59914,
+      "nom_a": "Dentifrice White Now",
+      "nom_b": "Dentifrice",
+      "verite": "PRICE_COMPARABLE_GROUP",
+      "score": 1.0
+    },
+    {
+      "type": "faux match",
+      "a": 43559,
+      "b": 59914,
+      "nom_a": "Dentifrice White Now Gold",
+      "nom_b": "Dentifrice",
+      "verite": "PRICE_COMPARABLE_GROUP",
+      "score": 1.0
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43561,
+      "b": 59829,
+      "nom_a": "Dentifrice Herbal Miswak",
+      "nom_b": "Dentifrice",
+      "score": 0.9608,
+      "raison": "parfum"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43562,
+      "b": 59893,
+      "nom_a": "Dentifrice Natural Elements Coco",
+      "nom_b": "Dentifrice",
+      "score": 0.8761,
+      "raison": "complet"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43566,
+      "b": 59867,
+      "nom_a": "Dentifrice protection charcoal",
+      "nom_b": "Dentifrice",
+      "score": 0.9155,
+      "raison": null
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43571,
+      "b": 59884,
+      "nom_a": "Dentifrice Max Fresh au charbon de Bambou",
+      "nom_b": "Dentifrice",
+      "score": 0.93,
+      "raison": null
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43577,
+      "b": 59919,
+      "nom_a": "Dentifrice Blancheur Détox Argile & Charbon Actif White Now",
+      "nom_b": "Dentifrice",
+      "score": 0.9287,
+      "raison": "variant_signature"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43579,
+      "b": 59892,
+      "nom_a": "Dentifrice au sel de rose et à la camomille",
+      "nom_b": "Dentifrice integral 8",
+      "score": 0.923,
+      "raison": "complet"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43590,
+      "b": 59920,
+      "nom_a": "Dentifrice white now blancheur sensitive",
+      "nom_b": "DENTIFRICE SIGNAL WHITE NOW SENSITIVE 75 ML",
+      "score": 0.99,
+      "raison": "variant_signature"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43593,
+      "b": 59831,
+      "nom_a": "Dentifrice Triple action extra Fresh",
+      "nom_b": "Dentifrice",
+      "score": 0.9358,
+      "raison": "gamme"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43602,
+      "b": 59826,
+      "nom_a": "Dentifrice Protection Maximale contre les Caries",
+      "nom_b": "Dentifrice",
+      "score": 0.93,
+      "raison": null
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43618,
+      "b": 59924,
+      "nom_a": "Dentifrice Multicomplet",
+      "nom_b": "Dentifrice",
+      "score": 0.8945,
+      "raison": "gamme"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43625,
+      "b": 59870,
+      "nom_a": "Dentifrice enfant Batman 6+",
+      "nom_b": "Dentifrice pour enfant",
+      "score": 0.9455,
+      "raison": "variant_signature"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43648,
+      "b": 57232,
+      "nom_a": "Vinaigre de cidre",
+      "nom_b": "Vinaigre naturel",
+      "score": 0.8627,
+      "raison": "nom_matching_key"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43656,
+      "b": 57250,
+      "nom_a": "Vinaigre blanc",
+      "nom_b": "Vinaigre blanc",
+      "score": 0.9122,
+      "raison": "variant_attributes"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43664,
+      "b": 63867,
+      "nom_a": "Mayonnaise",
+      "nom_b": "Mayonnaise",
+      "score": 0.99,
+      "raison": "product_kind"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43675,
+      "b": 64266,
+      "nom_a": "Vinaigrette pour salade à l'Italienne aux oignons au paprika et aux fines herbes",
+      "nom_b": "Sauce salade italienne",
+      "score": 0.8285,
+      "raison": "product_kind"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43677,
+      "b": 64263,
+      "nom_a": "Sauce barbecue",
+      "nom_b": "Sauce barbecue",
+      "score": 0.99,
+      "raison": "product_kind"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43678,
+      "b": 64265,
+      "nom_a": "Sauce chili",
+      "nom_b": "Sauce chili",
+      "score": 0.99,
+      "raison": "product_kind"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43679,
+      "b": 64260,
+      "nom_a": "Vinaigrette des mille-îles",
+      "nom_b": "Sauce salade",
+      "score": 0.8835,
+      "raison": "product_kind"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43681,
+      "b": 64262,
+      "nom_a": "Garlic sauce",
+      "nom_b": "Sauce garlic",
+      "score": 0.99,
+      "raison": "product_kind"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43682,
+      "b": 64264,
+      "nom_a": "Mexicaine sauce",
+      "nom_b": "Sauce méxicaine",
+      "score": 0.99,
+      "raison": "product_kind"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43687,
+      "b": 63882,
+      "nom_a": "Mayonnaise",
+      "nom_b": "Mayonnaise",
+      "score": 0.99,
+      "raison": "product_kind"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43716,
+      "b": 56812,
+      "nom_a": "Ketchup",
+      "nom_b": "Ketchup",
+      "score": 0.9092,
+      "raison": "product_kind"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43722,
+      "b": 57268,
+      "nom_a": "Vinaigre balsamique",
+      "nom_b": "Vinaigre balsamique",
+      "score": 0.9223,
+      "raison": "format"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43726,
+      "b": 64300,
+      "nom_a": "Sauce balsamique pour salade",
+      "nom_b": "Sauce salade balsamic",
+      "score": 0.9523,
+      "raison": "product_kind"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43728,
+      "b": 69190,
+      "nom_a": "Sauce à pizza aromatisée",
+      "nom_b": "Sauce Pizza",
+      "score": 0.8325,
+      "raison": "nom"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43735,
+      "b": 51456,
+      "nom_a": "Moutarde de Dijon",
+      "nom_b": "Moutarde de dijon",
+      "score": 0.99,
+      "raison": "product_kind"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43736,
+      "b": 51446,
+      "nom_a": "Moutarde de Dijon",
+      "nom_b": "Moutarde de dijon",
+      "score": 0.99,
+      "raison": "product_kind"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43752,
+      "b": 63871,
+      "nom_a": "Mayonnaise",
+      "nom_b": "Mayonnaise",
+      "score": 0.99,
+      "raison": "product_kind"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43784,
+      "b": 64298,
+      "nom_a": "Sauce tartare",
+      "nom_b": "Sauce tartare",
+      "score": 0.99,
+      "raison": "product_kind"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43799,
+      "b": 69199,
+      "nom_a": "Sauce à pizza",
+      "nom_b": "Sauce pizza",
+      "score": 0.8539,
+      "raison": "variant_attributes"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43817,
+      "b": 64243,
+      "nom_a": "Sauce barbecue",
+      "nom_b": "Sauce barbecue",
+      "score": 0.99,
+      "raison": "product_kind"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43819,
+      "b": 63880,
+      "nom_a": "Mayonnaise",
+      "nom_b": "Mayonnaise",
+      "score": 0.99,
+      "raison": "product_kind"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43845,
+      "b": 64285,
+      "nom_a": "Vinaigrette pour salade miel moutarde",
+      "nom_b": "Sauce salade",
+      "score": 0.96,
+      "raison": "product_kind"
+    },
+    {
+      "type": "envoyé en review",
+      "a": 43861,
+      "b": 63860,
+      "nom_a": "Mayonnaise à l'ail",
+      "nom_b": "Mayonnaise",
+      "score": 0.99,
+      "raison": "product_kind"
+    }
+  ],
+  "groupes_prix": {
+    "groupes_prix_annotes": 301,
+    "groupes_prix_detectes": 161,
+    "rappel": 0.5349,
+    "precision_sur_annotees": 0.482,
+    "proposes_total": 398
+  },
+  "memoire_reinjectee": {
+    "scope": "TOUS",
+    "paires_annotees_evaluees": 697,
+    "automatique": {
+      "precision": 1.0,
+      "rappel": 0.9944,
+      "f1": 0.9972,
+      "tp": 178,
+      "fp": 0,
+      "fn": 1,
+      "tn": 518
+    },
+    "decisif": {
+      "precision": 1.0,
+      "rappel": 0.9944,
+      "f1": 0.9972,
+      "tp": 178,
+      "fp": 0,
+      "fn": 1,
+      "tn": 225
+    },
+    "abstentions_sur_annotees": 293,
+    "taux_abstention": 0.4204,
+    "abstentions_totales": 399,
+    "matchs_proposes_total": 187,
+    "confusion": {
+      "NOT_SAME_PRODUCT→NON_MATCH": 217,
+      "PRICE_COMPARABLE_GROUP→ABSTAIN": 293,
+      "PRICE_COMPARABLE_GROUP→NON_MATCH": 8,
+      "SAME_PRODUCT→MATCH": 178,
+      "SAME_PRODUCT→NON_MATCH": 1
+    }
+  },
+  "generalisation": {
+    "sans_annotation": {
+      "scope": "TOUS",
+      "paires_annotees_evaluees": 279,
+      "automatique": {
+        "precision": 0.8983,
+        "rappel": 0.7361,
+        "f1": 0.8092,
+        "tp": 53,
+        "fp": 6,
+        "fn": 19,
+        "tn": 201
+      },
+      "decisif": {
+        "precision": 0.8983,
+        "rappel": 0.9636,
+        "f1": 0.9298,
+        "tp": 53,
+        "fp": 6,
+        "fn": 2,
+        "tn": 68
+      },
+      "abstentions_sur_annotees": 150,
+      "taux_abstention": 0.5376,
+      "abstentions_totales": 487,
+      "matchs_proposes_total": 144,
+      "confusion": {
+        "NOT_SAME_PRODUCT→ABSTAIN": 63,
+        "NOT_SAME_PRODUCT→MATCH": 2,
+        "NOT_SAME_PRODUCT→NON_MATCH": 21,
+        "PRICE_COMPARABLE_GROUP→ABSTAIN": 70,
+        "PRICE_COMPARABLE_GROUP→MATCH": 4,
+        "PRICE_COMPARABLE_GROUP→NON_MATCH": 47,
+        "SAME_PRODUCT→ABSTAIN": 17,
+        "SAME_PRODUCT→MATCH": 53,
+        "SAME_PRODUCT→NON_MATCH": 2
+      }
+    },
+    "avec_annotation": {
+      "scope": "TOUS",
+      "paires_annotees_evaluees": 279,
+      "automatique": {
+        "precision": 0.8983,
+        "rappel": 0.7361,
+        "f1": 0.8092,
+        "tp": 53,
+        "fp": 6,
+        "fn": 19,
+        "tn": 201
+      },
+      "decisif": {
+        "precision": 0.8983,
+        "rappel": 0.9636,
+        "f1": 0.9298,
+        "tp": 53,
+        "fp": 6,
+        "fn": 2,
+        "tn": 68
+      },
+      "abstentions_sur_annotees": 150,
+      "taux_abstention": 0.5376,
+      "abstentions_totales": 431,
+      "matchs_proposes_total": 174,
+      "confusion": {
+        "NOT_SAME_PRODUCT→ABSTAIN": 63,
+        "NOT_SAME_PRODUCT→MATCH": 2,
+        "NOT_SAME_PRODUCT→NON_MATCH": 21,
+        "PRICE_COMPARABLE_GROUP→ABSTAIN": 70,
+        "PRICE_COMPARABLE_GROUP→MATCH": 4,
+        "PRICE_COMPARABLE_GROUP→NON_MATCH": 47,
+        "SAME_PRODUCT→ABSTAIN": 17,
+        "SAME_PRODUCT→MATCH": 53,
+        "SAME_PRODUCT→NON_MATCH": 2
+      }
+    },
+    "taille_apprentissage": 418,
+    "taille_test": 279
+  },
+  "persistance": {
+    "prix": {
+      "decisions": 697,
+      "decisions_retrouvees": 697,
+      "perdues_identite_modifiee": 0,
+      "perdues_offre_disparue": 0,
+      "taux_survie": 1.0,
+      "offres": 2264,
+      "empreintes_stables": 2264,
+      "empreintes_cassees": 0,
+      "offres_disparues": 0,
+      "taux_stabilite": 1.0
+    },
+    "promo_titre": {
+      "decisions": 697,
+      "decisions_retrouvees": 0,
+      "perdues_identite_modifiee": 697,
+      "perdues_offre_disparue": 0,
+      "taux_survie": 0.0,
+      "offres": 2264,
+      "empreintes_stables": 0,
+      "empreintes_cassees": 2264,
+      "offres_disparues": 0,
+      "taux_stabilite": 0.0
+    },
+    "description": {
+      "decisions": 697,
+      "decisions_retrouvees": 0,
+      "perdues_identite_modifiee": 697,
+      "perdues_offre_disparue": 0,
+      "taux_survie": 0.0,
+      "offres": 2264,
+      "empreintes_stables": 0,
+      "empreintes_cassees": 2264,
+      "offres_disparues": 0,
+      "taux_stabilite": 0.0
+    },
+    "url": {
+      "decisions": 697,
+      "decisions_retrouvees": 0,
+      "perdues_identite_modifiee": 697,
+      "perdues_offre_disparue": 0,
+      "taux_survie": 0.0,
+      "offres": 2264,
+      "empreintes_stables": 0,
+      "empreintes_cassees": 2264,
+      "offres_disparues": 0,
+      "taux_stabilite": 0.0
+    },
+    "realiste": {
+      "decisions": 697,
+      "decisions_retrouvees": 287,
+      "perdues_identite_modifiee": 372,
+      "perdues_offre_disparue": 38,
+      "taux_survie": 0.4118,
+      "offres": 2264,
+      "empreintes_stables": 1399,
+      "empreintes_cassees": 784,
+      "offres_disparues": 81,
+      "taux_stabilite": 0.6179
+    }
+  },
+  "referentiels": {
+    "referentiels": 133,
+    "offres_couvertes": 266,
+    "offres_scope": 2000,
+    "taux_couverture": 0.133,
+    "distribution_tailles": {
+      "2": 133
+    },
+    "violations_une_offre_par_site": 0,
+    "coherence_verite_terrain": {
+      "memes_produits_regroupes": 121,
+      "memes_produits_separes": 58,
+      "produits_distincts_separes": 513,
+      "produits_distincts_fusionnes": 5
+    }
+  },
+  "implementation_de_reference": {
+    "accord_blocking": 1.0,
+    "accord_decisions": 0.8562,
+    "divergences": 111,
+    "divergences_vers_abstention": 94,
+    "performance": {
+      "scope": "TOUS",
+      "paires_annotees_evaluees": 697,
+      "automatique": {
+        "precision": 0.9,
+        "rappel": 0.5531,
+        "f1": 0.6851,
+        "tp": 99,
+        "fp": 11,
+        "fn": 80,
+        "tn": 507
+      },
+      "decisif": {
+        "precision": 0.9,
+        "rappel": 0.99,
+        "f1": 0.9429,
+        "tp": 99,
+        "fp": 11,
+        "fn": 1,
+        "tn": 135
+      },
+      "abstentions_sur_annotees": 451,
+      "taux_abstention": 0.6471,
+      "abstentions_totales": 564,
+      "matchs_proposes_total": 114,
+      "confusion": {
+        "NOT_SAME_PRODUCT→ABSTAIN": 174,
+        "NOT_SAME_PRODUCT→MATCH": 4,
+        "NOT_SAME_PRODUCT→NON_MATCH": 39,
+        "PRICE_COMPARABLE_GROUP→ABSTAIN": 198,
+        "PRICE_COMPARABLE_GROUP→MATCH": 7,
+        "PRICE_COMPARABLE_GROUP→NON_MATCH": 96,
+        "SAME_PRODUCT→ABSTAIN": 79,
+        "SAME_PRODUCT→MATCH": 99,
+        "SAME_PRODUCT→NON_MATCH": 1
+      }
+    }
+  },
+  "temps_s": {
+    "blocking": 0.69,
+    "scoring": 0.62
+  }
+}

@@ -1,0 +1,10 @@
+# Étude comparative entity resolution — dépendances d'exécution
+#
+# Aucune bibliothèque d'apprentissage automatique n'est nécessaire :
+# l'algorithme de Fellegi-Sunter est implémenté directement, et les plongements
+# sémantiques sont livrés pré-calculés dans le dataset.
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+ipykernel>=6.0
+nbformat>=5.9

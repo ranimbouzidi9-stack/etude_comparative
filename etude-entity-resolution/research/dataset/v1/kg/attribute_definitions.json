@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "code": "saveur",
+    "label": "Saveur",
+    "data_type": "text"
+  },
+  {
+    "id": 2,
+    "code": "nutrition",
+    "label": "nutrition",
+    "data_type": "text"
+  }
+]
